@@ -1,7 +1,7 @@
 company,domain,signal,lane,title,location,posted,first_seen,new_this_run,url
 Amplitude,amplitude.com,sdr,1 gap,Sales Development Representative,San Francisco ,2026-10-28,2026-11-02,,https://jobs.ashbyhq.com/amplitude/fcd83232-aaa4-4d50-b67c-2b7921f99c6a
-Brex,brex.com,ops,1 gap,"Director, Revenue Operations","Seattle, Washington, United States",2026-11-17,2026-10-14,,https://www.brex.com/careers/8865086002?gh_jid=8865086002
-Brex,brex.com,sdr,1 gap,"Manager, Sales Development","Salt Lake City, Utah, United States",2026-11-06,2026-10-14,,https://www.brex.com/careers/8477492002?gh_jid=8477492002
+Brex,brex.com,ops,1 gap,"Director, Revenue Operations","San Francisco, California, United States",2026-11-17,2026-10-14,,https://www.brex.com/careers/8716927002?gh_jid=8716927002
+Brex,brex.com,sdr,1 gap,"Manager, Sales Development","New York, New York, United States",2026-11-25,2026-10-14,,https://www.brex.com/careers/8477508002?gh_jid=8477508002
 Brex,brex.com,sdr,1 gap,Outbound Sales Development Representative,"Salt Lake City, Utah, United States",2026-09-30,2026-10-14,,https://www.brex.com/careers/8814628002?gh_jid=8814628002
 Drata,drata.com,ops,1 gap,Senior Marketing Operations Manager,Hybrid - San Francisco,2026-08-26,2026-10-14,,https://jobs.ashbyhq.com/drata/6f8d57db-1008-4c54-90f5-64028ab767a3
 Drata,drata.com,ops,1 gap,Revenue Operations Manager,Hybrid - San Francisco,2026-09-22,2026-10-14,,https://jobs.ashbyhq.com/drata/7ee6086a-3d73-427a-a5e0-2a768d9595ef
@@ -10,7 +10,9 @@ FullStory,fullstory.com,sdr,1 gap,Sales Development Representative ,Atlanta,2026
 Greenhouse,greenhouse.io,sdr,1 gap,Enterprise Sales Development Representative,Anywhere in the United States,2026-11-03,2026-10-14,,https://job-boards.greenhouse.io/greenhouse/jobs/8234044?gh_jid=8234044
 Greenhouse,greenhouse.io,sdr,1 gap,Mid-Market Sales Development Representative,Anywhere in the United States,2026-11-03,2026-10-14,,https://job-boards.greenhouse.io/greenhouse/jobs/6180015?gh_jid=6180015
 Hex,hex.tech,sdr,1 gap,Sales Development Representative,San Francisco,2025-01-24,2026-10-14,,https://jobs.ashbyhq.com/hex/93be0230-02b0-422c-95f2-128a430e5673
+Hex,hex.tech,sdr,1 gap,"Manager, Sales Development",New York,2026-11-24,2026-11-30,yes,https://jobs.ashbyhq.com/hex/e251f514-6602-4ee8-ba58-eb8e6b1f9a0d
 Intercom,intercom.com,ops,1 gap,Senior Sales Operations Manager,"San Francisco, California",2026-11-20,2026-10-14,,https://job-boards.greenhouse.io/intercom/jobs/8196135
+Mercury,mercury.com,sdr,1 gap,Manager - Sales Development,"San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",2026-11-23,2026-11-30,yes,https://job-boards.greenhouse.io/mercury/jobs/6268832004
 Mercury,mercury.com,sdr,1 gap,Sales Development Representative,"San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",2026-11-20,2026-10-14,,https://job-boards.greenhouse.io/mercury/jobs/6167220004
 Metabase,metabase.com,ops,1 gap,Marketing Operations,Remote-US,2026-11-09,2026-11-16,,https://jobs.lever.co/metabase/ca81833e-6f96-4167-ac8f-f1d9db663a7a
 Notion,notion.so,sdr,1 gap,"Manager, Sales Development","New York, New York",2026-10-13,2026-10-14,,https://jobs.ashbyhq.com/notion/d02d5ff4-fea3-4be8-b142-cb120e966399
@@ -21,12 +23,10 @@ Ramp,ramp.com,sdr,1 gap,"Sales Development Representative, SMB","New York, NY (H
 Ramp,ramp.com,sdr,1 gap,"Manager, Sales Development | SMB","New York, NY (HQ)",2026-09-17,2026-10-14,,https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca
 Ramp,ramp.com,sdr,1 gap,"Enterprise Manager, Sales Development","New York, NY (HQ)",2026-10-08,2026-10-14,,https://jobs.ashbyhq.com/ramp/ec51d0aa-a167-4c38-b955-07c55057267d
 Ramp,ramp.com,sdr,1 gap,"Sales Development Representative, Strategic Accounts","New York, NY (HQ)",2026-09-25,2026-10-14,,https://jobs.ashbyhq.com/ramp/7c55aa7c-90a5-46af-9ce7-134fbf370284
-Ramp,ramp.com,sdr,1 gap,"Manager, Sales Development, Public Sector ","New York, NY (HQ)",2026-10-09,2026-10-14,,https://jobs.ashbyhq.com/ramp/530d1596-c1bf-41aa-9915-548a692ed66e
-Unify,unify.com,sdr,1 gap,BDR Manager,New York Office,2026-11-20,2026-11-23,yes,https://jobs.ashbyhq.com/unify/22e7c4c3-f5a5-4ad6-b792-e343a1792e5d
+Unify,unify.com,sdr,1 gap,BDR Manager,New York Office,2026-11-20,2026-11-23,,https://jobs.ashbyhq.com/unify/22e7c4c3-f5a5-4ad6-b792-e343a1792e5d
 Unify,unify.com,sdr,1 gap,Sales Development Representative,San Francisco Office,2026-09-29,2026-10-14,,https://jobs.ashbyhq.com/unify/9ba552ad-dc0c-44ce-be05-b28c12b27018
-Unify,unify.com,sdr,1 gap,SDR Manager,New York Office,2026-11-20,2026-11-23,yes,https://jobs.ashbyhq.com/unify/6a47da49-60bc-42e5-9f2e-dfbcb57b598a
+Unify,unify.com,sdr,1 gap,SDR Manager,New York Office,2026-11-20,2026-11-23,,https://jobs.ashbyhq.com/unify/6a47da49-60bc-42e5-9f2e-dfbcb57b598a
 Vanta,vanta.com,sdr,1 gap,"Sales Development Representative, Enterprise","San Francisco, CA",2026-10-15,2026-10-19,,https://jobs.ashbyhq.com/vanta/c4652ceb-a50d-4dad-ab08-a386617a53f5
-Brex,brex.com,marketing_leader,2 empty seat,"Director, Marketing Operations","New York, New York, United States",2026-10-16,2026-10-19,,https://www.brex.com/careers/8895333002?gh_jid=8895333002
 Drata,drata.com,marketing_leader,2 empty seat,"Senior Director, Demand Generation",Remote - US ,2026-07-08,2026-10-14,,https://jobs.ashbyhq.com/drata/1f9f0aff-d60f-4e0d-8d6f-333551826251
-Gusto,gusto.com,marketing_leader,2 empty seat,Head of Marketing - Symmetry,"Denver, CO - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid",2026-11-18,2026-10-14,,https://job-boards.greenhouse.io/gusto/jobs/8224182
+Gusto,gusto.com,marketing_leader,2 empty seat,Head of Marketing - Symmetry,"Denver, CO - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid",2026-11-23,2026-10-14,,https://job-boards.greenhouse.io/gusto/jobs/8224182
 Notion,notion.so,marketing_leader,2 empty seat,Head of Demand Engine,"San Francisco, California",2026-07-28,2026-10-14,,https://jobs.ashbyhq.com/notion/adb34b7e-89f3-4365-9f8f-4c98d50cc0fd
