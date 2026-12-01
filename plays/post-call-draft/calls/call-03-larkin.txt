@@ -1,0 +1,17 @@
+Meeting: Mossbank <> Larkin Outdoor, follow-up
+Date: 2026-12-01 16:00 ET
+Attendees: owen.brightwater@larkinoutdoor.example, dan@mossbank.example
+
+Quick recap
+Owen gave an update on budget. Dan asked what would need to be true for a Q2 start.
+
+Summary
+- Larkin's freight spend is about $6.5M a year across 22 carriers, heavy on LTL to retail DCs.
+- Owen said the operations team wants the tool but "the budget is frozen until the new fiscal year starts in April."
+- They currently use a TMS with a basic audit module that Owen described as "a rules engine nobody has touched since 2023."
+- Objection: Owen wants to see a reference customer in outdoor or sporting goods before April.
+- Owen mentioned that their VP Operations, Dale Pruitt, will own the evaluation in Q2.
+
+Next steps
+- Owen suggested reconnecting in April once the budget is approved.
+- Dan to send one reference customer story in the meantime.

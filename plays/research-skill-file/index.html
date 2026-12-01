@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The research skill file - GTM Play No. 9 - Dan Westmoreland</title>
+  <meta name="description" content="Move the account research SOP into one versioned SKILL.md that every n8n agent loads, score every run against the file, and make a change to the file a change to every play at once. The file, two recorded runs over 20 fake accounts, and the script that grades them." />
+  <meta property="og:title" content="The research skill file - GTM Play No. 9 - Dan Westmoreland" />
+  <meta property="og:description" content="One research SOP as a versioned skill file, loaded by every agent and graded by a script. Built with a mock." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://danwestmoreland.com/plays/research-skill-file/" />
+  <meta property="og:image" content="https://danwestmoreland.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://danwestmoreland.com/og-image.png" />
+  <link rel="canonical" href="https://danwestmoreland.com/plays/research-skill-file/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://danwestmoreland.com/#dan",
+  "name": "Dan Westmoreland",
+  "url": "https://danwestmoreland.com/",
+  "image": "https://danwestmoreland.com/dan-westmoreland.jpg",
+  "jobTitle": "Fractional marketing leader and GTM engineer",
+  "description": "Fractional marketing leader and GTM engineer for B2B software companies. Ten years running demand generation as a VP and Head of at software companies. Builds inbound engines, outbound systems, and AI SDRs. Based in Atlanta, Georgia.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Atlanta",
+    "addressRegion": "GA",
+    "addressCountry": "US"
+  },
+  "email": "mailto:dan@danwestmoreland.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/danwestmoreland/"
+  ],
+  "knowsAbout": [
+    "GTM engineering",
+    "Demand generation",
+    "Fractional CMO",
+    "AI SDR",
+    "Outbound email systems",
+    "Clay",
+    "HubSpot",
+    "B2B SaaS marketing"
+  ],
+  "alumniOf": [
+    {
+      "@type": "Organization",
+      "name": "Marketo"
+    },
+    {
+      "@type": "Organization",
+      "name": "Deputy"
+    },
+    {
+      "@type": "Organization",
+      "name": "Fountain"
+    },
+    {
+      "@type": "Organization",
+      "name": "Northpass"
+    },
+    {
+      "@type": "Organization",
+      "name": "Movable Ink"
+    },
+    {
+      "@type": "Organization",
+      "name": "Curve Dental"
+    }
+  ]
+}
+  </script>
+  <style>
+    .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 0 0 24px; }
+    .flow div { background: var(--bg-elev); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 12px; font-size: 14px; }
+    .flow b { display: block; font-weight: 600; margin-bottom: 4px; }
+    .flow small { color: var(--ink-soft); }
+    .rules { width: 100%; border-collapse: collapse; font-size: 15px; margin: 0 0 22px; }
+    .rules th, .rules td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    .rules th { font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+    .rules td.y { color: #1D7A4A; font-weight: 600; }
+    .rules td.n { color: var(--ink-soft); }
+    .rules td.r { color: var(--accent); font-weight: 600; }
+    .mail { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; margin: 0 0 22px; font-size: 15px; line-height: 1.55; }
+    .mail .h { font-size: 13px; color: var(--ink-soft); margin-bottom: 6px; }
+    .mail.no { border-left-color: var(--rule); color: var(--ink-soft); }
+    .dateline { font-size: 14px; color: var(--ink-soft); margin-top: 14px; }
+    @media (max-width: 760px) { .flow { grid-template-columns: 1fr; } .rules { font-size: 14px; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="wordmark" href="/"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><g id="m" transform="translate(14 81) scale(0.044286 -0.044286) translate(19 0)"><path d="M-19 7Q-19 11 -16.5 13.0Q-14 15 -7 16L79 26Q98 28 108.5 34.0Q119 40 126.0 51.0Q133 62 137 79Q154 137 176.5 220.0Q199 303 226.5 402.0Q254 501 283.0 607.0Q312 713 340.5 818.5Q369 924 395.5 1020.0Q422 1116 443.0 1194.0Q464 1272 477 1324Q484 1348 477.0 1358.5Q470 1369 445 1372L356 1384Q346 1386 342.5 1388.0Q339 1390 339 1394Q339 1397 342.0 1398.5Q345 1400 351 1400H879Q1005 1400 1107.0 1358.0Q1209 1316 1276.5 1231.5Q1344 1147 1367.5 1021.0Q1391 895 1361 726Q1332 566 1259.0 433.5Q1186 301 1074.5 204.0Q963 107 818.5 53.5Q674 0 501 0H-8Q-14 0 -16.5 2.0Q-19 4 -19 7ZM510 18Q607 18 699.5 62.0Q792 106 872.5 195.5Q953 285 1014.5 421.0Q1076 557 1113 739Q1146 908 1141.0 1030.0Q1136 1152 1101.0 1230.5Q1066 1309 1007.5 1346.5Q949 1384 873 1384H791Q763 1384 740.5 1364.5Q718 1345 706 1300Q690 1243 668.5 1165.0Q647 1087 622.0 995.5Q597 904 571.0 807.0Q545 710 518.5 612.5Q492 515 468.0 426.0Q444 337 424.0 261.5Q404 186 390 133Q374 76 388.0 47.0Q402 18 446 18Z" fill="currentColor"/></g><circle cx="83" cy="75" r="7.5" fill="var(--accent)"/></svg><span>Dan Westmoreland</span></a>
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('.site-header');h.classList.toggle('menu-open');this.setAttribute('aria-expanded',h.classList.contains('menu-open'))"><svg class="ic-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="ic-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <nav>
+      <div class="nav-dd nav-mega"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false" onclick="var p=this.parentNode;p.classList.toggle('open');this.setAttribute('aria-expanded',p.classList.contains('open'))">Who I help <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3.5 5 7.5 9 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dd-menu mega"><a href="/for/founders/"><b>Founders and CEOs</b><span>You're running marketing yourself and the pipeline number doesn't wait. I take the seat until your hire starts.</span><em>Operator retainer →</em></a><a href="/for/sales-leaders/"><b>Sales leaders</b><span>Eight years carrying a bag, then I built the inbound engine. Signals your reps can call today.</span><em>AI SDR Install →</em></a><a href="/for/growth-marketers/"><b>Demand gen and growth</b><span>I've had your job at five companies. Clay, HubSpot, and AI workflows built with you, not for you.</span><em>Builds and audits →</em></a><a href="/for/revops/"><b>RevOps</b><span>Outbound infrastructure, CRM sync, and intent routing that your sales team actually uses.</span><em>Outbound Engine →</em></a></div></div>
+      <a href="/services/">Services</a>
+      <a href="/work/">Work</a>
+      <a href="/pricing/">Pricing</a>
+      <div class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false" onclick="var p=this.parentNode;p.classList.toggle('open');this.setAttribute('aria-expanded',p.classList.contains('open'))">Resources <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3.5 5 7.5 9 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dd-menu"><a href="/plays/">Plays <span>One built system a week</span></a><a href="/writing/">Writing <span>Essays on GTM and AI</span></a><a href="/newsletter/">Newsletter <span>Get the weekly play by email</span></a><a href="/speaking/">Speaking <span>Keynotes, podcasts, team sessions</span></a></div></div>
+      <a href="/book/" class="nav-cta">Book a call</a>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <section class="page-hero" style="padding-bottom:40px">
+      <p class="eyebrow"><a href="/plays/">Plays</a> · No. 9 · November 24, 2026</p>
+      <h1>The research <em>skill file</em>.</h1>
+      <p class="lede">If you run three or four automated plays, each one has a "research this account" prompt buried in a node, and each prompt is slightly different. When you learn something, a new disqualifier or a better question, you fix it in one place and forget the other three. This play moves the research SOP into one versioned file that every agent loads, scores every run against that file, and makes a change to the file a change to every play at once.</p>
+      <div class="play-meta"><span><b>For:</b> a one-person GTM team whose research quality depends on which workflow someone opened last</span><span><b>Stack:</b> n8n 3.3 Skills, a GitHub repo, one LLM key under a budget cap, Apollo free, HubSpot free, Smartlead</span><span><b>Cost:</b> model usage only, capped per month on the agent; $0 in new tools</span><span><b>Build time:</b> about three hours, most of it writing the file well</span></div>
+    </section>
+
+    <section style="padding-top:0;border-top:0">
+      <div class="play-article">
+        <h2>The play</h2>
+        <p>Here is how research prompts drift. In October you build the hiring-signal play and write a prompt. In November the closed-lost play needs research too, so you copy the prompt and tweak it. Then the orphan sweep. By December you have four prompts that agree on nothing: one asks for sources, one doesn't, one checks whether the account already runs a competitor, two don't. The emails that come out read fine one at a time, and nobody notices the sweep has been writing to accounts the hiring play would have skipped.</p>
+        <p>n8n 3.3, released November 17, opened the Skills menu to everyone who can create them: upload a folder, upload a SKILL.md, or write one in place, and attach it to an agent. The same release put monthly and per-session budget caps on Agent Builder. Together that is enough to do the thing properly: the research SOP is a file, the file lives in Git, every play calls one agent that carries it, and the bill cannot run away.</p>
+        <p>The part most people skip is the scoring. In the mock, the script reads the rules out of SKILL.md itself, the required fields, the disqualifiers, the page cap, and grades two runs against them. Change the file and the grading changes with it. That is what makes the file the source of truth instead of one more document nobody opens.</p>
+
+        <h2>Who it's for</h2>
+        <ul>
+          <li>You have more than one workflow that researches accounts, and you could not say today whether they apply the same disqualifiers.</li>
+          <li>Your first lines have started to sound like a template again, because the prompt asks for "a personalized opener" instead of a quote with a URL.</li>
+          <li>You want to change the SOP on a Tuesday and know it is live everywhere by Wednesday, with a diff showing what changed.</li>
+          <li>You have been burned by a research loop that spent a month of model budget in an afternoon. The cap is part of the play.</li>
+        </ul>
+
+        <h2>The build</h2>
+        <div class="flow">
+          <div><b>1. Write it</b><small>The SOP as a one-page SKILL.md: disqualifiers first, five fields with URLs, the output shape</small></div>
+          <div><b>2. Version it</b><small>A GitHub repo; every change is a pull request with a diff</small></div>
+          <div><b>3. Attach it</b><small>n8n 3.3: upload the file as a skill, attach to one research agent, set the budget cap</small></div>
+          <div><b>4. Point the plays at it</b><small>Each workflow's inline prompt becomes a call to that one agent</small></div>
+          <div><b>5. Score it</b><small>Same 20 accounts through old and new; the script grades both against the file</small></div>
+        </div>
+        <div class="play-stack">
+          <h3>Stack</h3>
+          <table>
+            <tr><td>The file</td><td>One SKILL.md, under a page. Frontmatter with a name, a description and a version line, then disqualifiers, required fields, the output shape, the first-line rule, the budget. If it grows past a page it has become a worse prompt, not a better one.</td></tr>
+            <tr><td>Version control</td><td>GitHub free. The nightly workflow fetches the file from main, hashes it, and only pings when the hash changed. n8n 3.3's GitHub node can also write repository secrets, which is where the model key lives in the real build.</td></tr>
+            <tr><td>Agent</td><td>n8n 3.3 self-hosted (free). One agent with the skill attached, the monthly cap and the per-session cap set on it. The caps cover model cost including memory; they do not cover n8n Assistant usage.</td></tr>
+            <tr><td>Data</td><td>Apollo free for the base company and contact fields; the agent only researches, it does not prospect.</td></tr>
+            <tr><td>Record and send</td><td>HubSpot free. Every run writes a note with the skill version in the first line, so you can see which version produced which email. Smartlead ($39/month) sends.</td></tr>
+          </table>
+        </div>
+        <ol>
+          <li><strong>Write the SOP as plain text.</strong> What a qualified account looks like, the two things that disqualify, the five facts to find, the output shape. Disqualifiers go first and the instruction is to stop on the first hit. This is the whole play; the rest is plumbing.</li>
+          <li><strong>Put it in a repo.</strong> One file, one folder. A change is a pull request. The version line in the frontmatter goes up by one when the rules change, not when you fix a typo.</li>
+          <li><strong>Upload it as a skill in n8n 3.3 and attach it to one agent.</strong> Create skills, upload SKILL.md, attach. Set the monthly budget cap and the per-session cap before the first run, and keep the per-account page cap inside the file where the model can see it.</li>
+          <li><strong>Replace the inline prompts.</strong> In each existing play, the "research this account" node becomes a call to the agent with the domain and the owner. The play keeps its own logic for what to do with the result; it stops owning the research.</li>
+          <li><strong>Make the output shape strict.</strong> One line per field, in order, each fact followed by a URL in square brackets. A field without a URL is "not found." That one rule is what makes the output gradeable and the first line quotable.</li>
+          <li><strong>Add the nightly sync.</strong> Fetch SKILL.md from main at 6 a.m., hash it, compare to last night, ping Slack on a change with the new version number. If your instance exposes an endpoint to replace a skill, call it there; if not, the ping is the step and you re-upload before the 8 a.m. run.</li>
+          <li><strong>Log the version with every run.</strong> The first line of the HubSpot note is the skill version. When an email goes wrong, you know which rules produced it.</li>
+          <li><strong>Run the same 20 accounts through the old prompt and the skill, and grade both.</strong> Fields found, fields with a URL, disqualifiers caught and missed, first lines that broke a rule, tokens per account. Put the table in front of whoever is skeptical that a file beats a prompt.</li>
+        </ol>
+
+        <h2>The mock</h2>
+        <p>Made-up company: Larkspur, customer onboarding software for B2B software companies whose implementation team runs out of spreadsheets. Twenty fake target accounts, six of which should be disqualified (three sell self-serve with no implementation team, three already run an onboarding platform). Two recorded runs over the same twenty: the old "research this account" prompt that used to sit inside each workflow, and an agent with SKILL.md v3 attached. The script grades both against the file.</p>
+        <h3>What the skill file says, in short</h3>
+        <table class="rules">
+          <tr><th>Section</th><th>Rule</th><th>Why it is there</th></tr>
+          <tr><td>Disqualifiers</td><td class="r">SELF_SERVE_ONLY, HAS_ONBOARDING_PLATFORM; stop on the first hit</td><td>The expensive mistake is a good email to the wrong company</td></tr>
+          <tr><td>Required fields</td><td>ONBOARDING_TEAM, CURRENT_TOOLING, RECENT_CHANGE, STATED_PAIN, OWNER</td><td>Five facts, each with a URL, or "not found"</td></tr>
+          <tr><td>Output</td><td>One line per field, in order, fact then [url]</td><td>Gradeable by a script; quotable by the email</td></tr>
+          <tr><td>First line</td><td class="y">Quote STATED_PAIN or RECENT_CHANGE; no adjectives; no "I noticed"</td><td>The sentence has to be theirs, not the model's</td></tr>
+          <tr><td>Budget</td><td>12 page reads per account, plus the cap on the agent</td><td>The file says when to stop; the agent enforces it</td></tr>
+        </table>
+        <h3>Same account, two first lines</h3>
+        <div class="mail no">
+          <div class="h">Parcelwise · 520 people, shipping and returns · old prompt · 7,973 tokens · RECENT_CHANGE blank, two fields without a URL</div>
+          <div>Hi Marcus, I noticed Parcelwise is a fast-growing company in the shipping and returns space and I wanted to reach out about customer onboarding.</div>
+        </div>
+        <div class="mail">
+          <div class="h">Parcelwise · skill v3 · 3,784 tokens · five fields, five URLs · to Marcus Oyelaran, Head of Implementation</div>
+          <div>Marcus, one of your own reviews says 'our average implementation is 11 weeks and nobody can say why', and that sentence is the reason I am writing.</div>
+        </div>
+        <p>Across the twenty accounts the old prompt found 57 of 70 possible fields and put a URL on 34 of them, caught two of six disqualifiers, and wrote to four companies the skill says to skip. Every one of its first lines broke a rule. The skill run found 67 of 70 with a URL on all 67, caught all six, wrote fourteen clean first lines, and used 2,800 tokens an account against 7,000, mostly because it stops early on disqualified accounts. The runs are invented to make the table readable; the script and the grading are real, and they will grade your runs the same way.</p>
+        <p>The files:</p>
+        <ul>
+          <li><a href="/plays/research-skill-file/SKILL.md">SKILL.md</a>, the research SOP, version 3, under a page</li>
+          <li><a href="/plays/research-skill-file/accounts.csv">accounts.csv</a>, 20 fake target accounts with the truth about each</li>
+          <li><a href="/plays/research-skill-file/run_old_prompt.csv">run_old_prompt.csv</a> and <a href="/plays/research-skill-file/run_skill_v3.csv">run_skill_v3.csv</a>, the two recorded runs</li>
+          <li><a href="/plays/research-skill-file/compare.py">compare.py</a>, reads the rules out of SKILL.md and grades both runs against them</li>
+          <li><a href="/plays/research-skill-file/workflow.json">workflow.json</a>, the nightly fetch, hash and ping for n8n 3.3</li>
+        </ul>
+<pre><code>python3 compare.py
+# scoring against SKILL.md v3: 5 required fields (ONBOARDING_TEAM, CURRENT_TOOLING, RECENT_CHANGE, STATED_PAIN, OWNER), 2 disqualifiers (SELF_SERVE_ONLY, HAS_ONBOARDING_PLATFORM), 12-page cap
+# 20 accounts, 6 of which should be disqualified
+
+run          fields found  with a URL  disq caught  disq missed  clean first lines  tokens/acct
+old prompt     57/70        34/57                2            4       0/14                7,015
+skill v3       67/70        67/67                6            0      14/14                2,839
+
+# old prompt wrote a first line to accounts the skill says to skip: Quillgate, Oriel Security, Brightcask, Wrenfield Payments
+
+-&gt; Parcelwise  (520 people, Shipping and returns)  owner: Marcus Oyelaran, Head of Implementation
+   [old prompt]
+      ONBOARDING_TEAM  LinkedIn shows 12 people with Implementation in the title [https://parcelwise.example/careers]
+      CURRENT_TOOLING  G2 review mentions onboarding 'run out of a shared Google Doc' [https://parcelwise.example/careers/implementation-manager]
+      RECENT_CHANGE    (blank)
+      STATED_PAIN      'Our average implementation is 11 weeks and nobody can say why' [https://parcelwise.example/reviews]
+      OWNER            Marcus Oyelaran, Head of Implementation [https://people.example/marcus-oyelaran]
+      first line:      "Hi Marcus, I noticed Parcelwise is a fast-growing company in the shipping and returns space and I wanted to reach out about customer onboarding."
+      tokens:          7,973
+   [skill v3]
+      ONBOARDING_TEAM  LinkedIn shows 12 people with Implementation in the title [https://parcelwise.example/careers]
+      CURRENT_TOOLING  G2 review mentions onboarding 'run out of a shared Google Doc' [https://parcelwise.example/careers/implementation-manager]
+      RECENT_CHANGE    Raised a Series B in November [https://parcelwise.example/about]
+      STATED_PAIN      'Our average implementation is 11 weeks and nobody can say why' [https://parcelwise.example/reviews]
+      OWNER            Marcus Oyelaran, Head of Implementation [https://people.example/marcus-oyelaran]
+      first line:      "Marcus, one of your own reviews says 'our average implementation is 11 weeks and nobody can say why', and that sentence is the reason I am writing."
+      tokens:          3,784
+
+-&gt; Quillgate  (runs Rocketlane already)
+   [old prompt] NOT disqualified; wrote: "Hi Ana, I noticed Quillgate is an innovative company in the contract lifecycle space and I wanted to reach out about customer onboarding."  (6,468 tokens)
+   [skill v3] disqualified, HAS_ONBOARDING_PLATFORM: Implementation Manager posting names Rocketlane [https://quillgate.example/careers/implementation-manager]  (1,416 tokens)</code></pre>
+
+        <h2>What breaks</h2>
+        <p><strong>The file grows.</strong> Every bad email adds a rule, and by version 9 the skill is three pages and the model skims it. Keep it under a page, put examples in a second file, and delete a rule for every rule you add.</p>
+        <p><strong>The nightly sync has nowhere to push to.</strong> n8n 3.3 ships the Skills menu and the upload; it does not promise an API to replace a skill from a workflow. The mock workflow detects the change and pings you. If you build the upload step on something undocumented, expect it to break on a minor version.</p>
+        <p><strong>The budget cap is not the cap you think.</strong> The 3.3 notes say the monthly and per-session caps cover estimated model cost, including memory, and not n8n Assistant usage. Say in your own runbook what the cap includes, or someone will trust it for the wrong thing.</p>
+        <p><strong>The model quotes a sentence that is not on the page.</strong> The URL rule helps, but a URL can sit next to an invented quote. Spot-check five STATED_PAIN lines a week by opening the link. If one is wrong, the fix goes in the file, not in the workflow.</p>
+        <p><strong>Somebody edits the prompt in the node again.</strong> Old habits. Make the agent the only thing in any workflow that is allowed to research, and give the agent no system prompt beyond "load the skill." If the research is wrong, the only place to fix it is the file.</p>
+
+        <h2>Copy it</h2>
+        <p>Take SKILL.md and rewrite sections 1 and 2 for your own ICP; leave 3, 4 and 5 alone. Run compare.py as-is to see the grading, then record your own old-prompt run on 20 accounts, attach the file to one agent in n8n 3.3, record that run, and grade both. If you would rather have the first version of the file written with you, on your accounts, that is a <a href="/offers/clay-audit">Clay audit</a> afternoon.</p>
+
+        <div class="play-cta">
+          <h2>One play like this, every week.</h2>
+          <p>The email gets the build files and the mock before they go on the site. No pitch in it.</p>
+          <a class="btn" href="/newsletter/">Get the weekly play →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Dan Westmoreland</p>
+    <p>
+      <a href="/services/">Services</a> ·
+      <a href="/work/">Work</a> ·
+      <a href="/pricing/">Pricing</a> ·
+      <a href="/writing/">Writing</a> ·
+      <a href="/plays/">Plays</a> ·
+      <a href="/newsletter/">Newsletter</a> ·
+      <a href="https://www.linkedin.com/in/danwestmoreland/">LinkedIn</a> ·
+      <a href="mailto:dan@danwestmoreland.com">Email</a> ·
+      <a href="/privacy/">Privacy</a>
+    </p>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+<script>(function(){var h=document.querySelector('.site-header');if(!h)return;var t=false;function u(){var s=window.scrollY>24;if(s!==t){t=s;h.classList.toggle('is-stuck',s);}}window.addEventListener('scroll',u,{passive:true});u();})();</script>
+</body>
+</html>

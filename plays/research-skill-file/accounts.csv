@@ -1,0 +1,21 @@
+company,domain,employees,segment,owner,title,self_serve_only,onboarding_platform
+Fieldnote Software,fieldnote.example,340,Field service management,Dana Whitcombe,VP Customer Success,no,none
+Parcelwise,parcelwise.example,520,Shipping and returns,Marcus Oyelaran,Head of Implementation,no,none
+Crewhaven,crewhaven.example,180,Construction scheduling,Lena Sorensen,Director of Customer Success,no,none
+Signalbrook Analytics,signalbrook.example,760,Product analytics,Theo Marchetti,VP Customer Experience,yes,none
+Quillgate,quillgate.example,290,Contract lifecycle,Ana Beltran,Head of Onboarding,no,Rocketlane
+Harborlight HR,harborlighthr.example,640,HR compliance,Priya Raghavan,VP Customer Success,no,none
+Tallyrook,tallyrook.example,210,Nonprofit accounting,Sam Delacroix,Director of Implementation,no,none
+Mapleline Health,maplelinehealth.example,910,Clinic scheduling,Jordan Achebe,SVP Customer Operations,no,none
+Driftpoint,driftpoint.example,150,Sales compensation,Elise Nakamura,Head of Customer Success,no,none
+Oriel Security,orielsec.example,430,Vendor risk,Kwame Asante,VP Customer Success,no,GUIDEcx
+Brightcask,brightcask.example,120,Email marketing,Nora Lindgren,Head of Growth,yes,none
+Stonefield Legal,stonefieldlegal.example,380,Legal practice management,Victor Haddad,Director of Onboarding,no,none
+Kiteway Logistics Software,kiteway.example,570,Freight TMS,Maya Fontaine,VP Implementation,no,none
+Ledgerline,ledgerline.example,260,Spend management,Owen Castellanos,Head of Customer Success,no,none
+Pinewatch,pinewatch.example,200,IT asset management,Ruth Abimbola,Director of Customer Success,no,none
+Verdant Commerce,verdantcommerce.example,820,B2B ecommerce,Felix Brandt,VP Customer Success,no,none
+Hollowell Labs,hollowelllabs.example,140,Lab information management,Grace Okonjo,Head of Implementation,no,none
+Northquay,northquay.example,480,Property management,Daniel Reyes,VP Customer Success,no,Arrows
+Saltfork,saltfork.example,230,Restaurant inventory,Ivy Tanaka,Director of Customer Success,no,none
+Wrenfield Payments,wrenfieldpay.example,690,Payments for SaaS,Carlos Mendes,Head of Growth,yes,none

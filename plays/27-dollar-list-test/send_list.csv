@@ -1,0 +1,54 @@
+email,first_name,last_name,title,company,domain,employees,industry,source,verdict
+aisha.quinn@arbordaynurseries.example,Aisha,Quinn,Director of Accounting,Arbor Day Nurseries,arbordaynurseries.example,320,Garden centers,Apollo free+MoltSets,valid
+aisha@dunbarfh.example,Aisha,Vasquez,Controller,Dunbar Funeral Homes,dunbarfh.example,240,Funeral homes,MoltSets,valid
+aisha@tallgrassstorage.example,Aisha,Ellison,Corporate Controller,Tallgrass Self Storage,tallgrassstorage.example,240,Self storage,MoltSets,valid
+alan.quinn@bramblewood.example,Alan,Quinn,Corporate Controller,Bramblewood Daycare,bramblewood.example,230,Childcare centers,MoltSets,valid
+alan@summitridgecc.example,Alan,Dawson,Corporate Controller,Summit Ridge Childcare,summitridgecc.example,720,Childcare centers,Apollo free,valid
+beatriz.abernathy@cobaltprint.example,Beatriz,Abernathy,Director of Accounting,Cobalt Printing,cobaltprint.example,220,Commercial printing,MoltSets,valid
+beatriz.brodeur@belmonthearing.example,Beatriz,Brodeur,Corporate Controller,Belmont Hearing Centers,belmonthearing.example,250,Audiology clinics,Apollo free,valid
+beatriz.zimmerman@haldenlogistics.example,Beatriz,Zimmerman,VP Finance,Halden Logistics,haldenlogistics.example,890,Freight and logistics,Apollo free+MoltSets,valid
+carla.novak@lakeshoredialysis.example,Carla,Novak,Assistant Controller,Lakeshore Dialysis,lakeshoredialysis.example,690,Dialysis centers,MoltSets,valid
+carla@vantageimaging.example,Carla,Ellison,Accounting Manager,Vantage Point Imaging,vantageimaging.example,350,Imaging centers,Apollo free+MoltSets,valid
+chris.castellano@hartwellems.example,Chris,Castellano,Assistant Controller,Hartwell Ambulance,hartwellems.example,570,Ambulance services,MoltSets,valid
+chris.gallagher@bramblewood.example,Chris,Gallagher,Corporate Controller,Bramblewood Daycare,bramblewood.example,230,Childcare centers,MoltSets,valid
+cxiong@zephyrcharter.example,Carla,Xiong,Controller,Zephyr Charter Schools,zephyrcharter.example,910,Charter schools,MoltSets,valid
+daniel.xiong@harborpointrx.example,Daniel,Xiong,Controller,Harbor Point Pharmacy,harborpointrx.example,290,Pharmacy chain,Apollo free+MoltSets,valid
+daniel_dawson@ridgewaydental.example,Daniel,Dawson,Director of Accounting,Ridgeway Dental Partners,ridgewaydental.example,420,Dental service organization,Apollo free,valid
+derek.dawson@yardleyappliance.example,Derek,Dawson,Director of Accounting,Yardley Appliance,yardleyappliance.example,280,Appliance retail,Apollo free,valid
+egallagher@redbarnsupply.example,Elena,Gallagher,Assistant Controller,Redbarn Farm Supply,redbarnsupply.example,450,Farm supply retail,Apollo free,valid
+fatima.bennett@cartwrightrental.example,Fatima,Bennett,Director of Accounting,Cartwright Equipment Rental,cartwrightrental.example,310,Equipment rental,MoltSets,valid
+fatima.brodeur@yardleyappliance.example,Fatima,Brodeur,Controller,Yardley Appliance,yardleyappliance.example,280,Appliance retail,MoltSets,valid
+fnovak@foxhollowpets.example,Fatima,Novak,Corporate Controller,Fox Hollow Pet Resorts,foxhollowpets.example,300,Pet boarding,Apollo free,valid
+gchakraborty@foxhollowpets.example,Grace,Chakraborty,Controller,Fox Hollow Pet Resorts,foxhollowpets.example,300,Pet boarding,Apollo free,valid
+gmbeki@ferncliffuc.example,Grace,Mbeki,VP Finance,Ferncliff Urgent Care,ferncliffuc.example,470,Urgent care clinics,Apollo free,valid
+hyates@quarryhillfit.example,Hannah,Yates,Accounting Manager,Quarry Hill Fitness,quarryhillfit.example,410,Fitness clubs,MoltSets,valid
+james@fallbrookhospice.example,James,Castellano,VP Finance,Fallbrook Hospice,fallbrookhospice.example,430,Hospice,MoltSets,valid
+jmbeki@everlybridal.example,Jorge,Mbeki,Controller,Everly Bridal,everlybridal.example,210,Bridal retail,Apollo free,valid
+jorge@copperleafderm.example,Jorge,Chakraborty,Accounting Manager,Copperleaf Dermatology,copperleafderm.example,360,Dermatology clinics,Apollo free,valid
+jorge@vantageimaging.example,Jorge,Quinn,Assistant Controller,Vantage Point Imaging,vantageimaging.example,350,Imaging centers,Apollo free+MoltSets,valid
+jzimmerman@quarryhillfit.example,Jorge,Zimmerman,Director of Accounting,Quarry Hill Fitness,quarryhillfit.example,410,Fitness clubs,MoltSets,valid
+kofi@tallgrassstorage.example,Kofi,Thornton,Accounting Manager,Tallgrass Self Storage,tallgrassstorage.example,240,Self storage,Apollo free+MoltSets,valid
+lishikawa@marigoldrg.example,Laura,Ishikawa,Corporate Controller,Marigold Restaurant Group,marigoldrg.example,980,Restaurants,Apollo free,valid
+marcus.lindqvist@meadowbrooklp.example,Marcus,Lindqvist,Assistant Controller,Meadowbrook Lawn & Pest,meadowbrooklp.example,440,Lawn and pest services,Apollo free,valid
+maria.mbeki@cobaltprint.example,Maria,Mbeki,Corporate Controller,Cobalt Printing,cobaltprint.example,220,Commercial printing,Apollo free,valid
+maria_rasmussen@crestlineurology.example,Maria,Rasmussen,Corporate Controller,Crestline Urology,crestlineurology.example,310,Urology clinics,MoltSets,valid
+mbennett@granitepeak.example,Marcus,Bennett,VP Finance,Granite Peak Outfitters,granitepeak.example,390,Outdoor retail,Apollo free,valid
+monica@summitridgecc.example,Monica,Farrow,Controller,Summit Ridge Childcare,summitridgecc.example,720,Childcare centers,Apollo free+MoltSets,valid
+nadia_ishikawa@ridgewaydental.example,Nadia,Ishikawa,Controller,Ridgeway Dental Partners,ridgewaydental.example,420,Dental service organization,Apollo free+MoltSets,valid
+ncastellano@everlybridal.example,Noah,Castellano,VP Finance,Everly Bridal,everlybridal.example,210,Bridal retail,Apollo free,valid
+nnovak@saltboxmattress.example,Nadia,Novak,VP Finance,Saltbox Mattress Co,saltboxmattress.example,290,Mattress retail,Apollo free,valid
+omar.jablonski@thistlepine.example,Omar,Jablonski,Director of Accounting,Thistle & Pine Bakeries,thistlepine.example,260,Bakery chain,Apollo free,valid
+ookafor@quarryhillfit.example,Omar,Okafor,Corporate Controller,Quarry Hill Fitness,quarryhillfit.example,410,Fitness clubs,Apollo free+MoltSets,valid
+paul.rasmussen@cartwrightrental.example,Paul,Rasmussen,Director of Accounting,Cartwright Equipment Rental,cartwrightrental.example,310,Equipment rental,Apollo free,valid
+priya.farrow@lakeshoredialysis.example,Priya,Farrow,Director of Accounting,Lakeshore Dialysis,lakeshoredialysis.example,690,Dialysis centers,MoltSets,valid
+raj.alvarez@lakeshoredialysis.example,Raj,Alvarez,Corporate Controller,Lakeshore Dialysis,lakeshoredialysis.example,690,Dialysis centers,MoltSets,valid
+raj.okafor@hartwellems.example,Raj,Okafor,Assistant Controller,Hartwell Ambulance,hartwellems.example,570,Ambulance services,Apollo free+MoltSets,valid
+rpemberton@redbarnsupply.example,Rachel,Pemberton,Director of Accounting,Redbarn Farm Supply,redbarnsupply.example,450,Farm supply retail,Apollo free,valid
+sfarrow@driftwoodhotels.example,Sofia,Farrow,Controller,Driftwood Hospitality,driftwoodhotels.example,870,Hotels,Apollo free,valid
+sofia.whitaker@yardleyappliance.example,Sofia,Whitaker,VP Finance,Yardley Appliance,yardleyappliance.example,280,Appliance retail,Apollo free,valid
+tessa.jablonski@meadowbrooklp.example,Tessa,Jablonski,VP Finance,Meadowbrook Lawn & Pest,meadowbrooklp.example,440,Lawn and pest services,Apollo free+MoltSets,valid
+tessa.okafor@meadowbrooklp.example,Tessa,Okafor,VP Finance,Meadowbrook Lawn & Pest,meadowbrooklp.example,440,Lawn and pest services,MoltSets,valid
+victor.mbeki@bramblewood.example,Victor,Mbeki,Assistant Controller,Bramblewood Daycare,bramblewood.example,230,Childcare centers,Apollo free,valid
+victor.novak@haldenlogistics.example,Victor,Novak,Accounting Manager,Halden Logistics,haldenlogistics.example,890,Freight and logistics,Apollo free+MoltSets,valid
+ygallagher@driftwoodhotels.example,Yuki,Gallagher,Director of Accounting,Driftwood Hospitality,driftwoodhotels.example,870,Hotels,Apollo free,valid
+yuki@dunbarfh.example,Yuki,Pemberton,Controller,Dunbar Funeral Homes,dunbarfh.example,240,Funeral homes,MoltSets,valid

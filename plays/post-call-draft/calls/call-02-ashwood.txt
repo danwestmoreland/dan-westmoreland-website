@@ -1,0 +1,17 @@
+Meeting: Mossbank <> Ashwood Medical Supply, discovery
+Date: 2026-12-01 13:30 ET
+Attendees: simone.ladd@ashwoodmed.example, kevin.ashwood.ops@gmail.com, dan@mossbank.example
+
+Quick recap
+Simone described Ashwood's freight process and asked about pricing. Kevin joined from the warehouse on his phone.
+
+Summary
+- Ashwood spends about $1.9M a year on freight, mostly parcel, across three carriers.
+- Invoices go straight to AP and are paid as billed; nobody audits them today.
+- Simone said "we probably leave money on the table but I have no idea how much."
+- They currently use a 3PL's reporting and QuickBooks; no freight audit tool.
+- Objection: Simone is not sure the savings would cover a subscription at their volume.
+- Kevin asked whether Mossbank could flag duplicate invoices, which happened twice last quarter.
+
+Next steps
+- Simone asked Dan to send some information on pricing and a sample savings report.

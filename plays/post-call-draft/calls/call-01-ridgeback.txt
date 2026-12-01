@@ -1,0 +1,18 @@
+Meeting: Mossbank <> Ridgeback Foods, intro call
+Date: 2026-12-01 10:00 ET
+Attendees: tara.holloway@ridgebackfoods.example, pete.marsh@ridgebackfoods.example, dan@mossbank.example
+
+Quick recap
+Tara and Pete walked through how Ridgeback handles freight invoices today. Dan showed the audit queue and the carrier dispute workflow.
+
+Summary
+- Ridgeback ships about 11,000 LTL and parcel loads a year across 14 carriers and spends roughly $4.2M on freight.
+- Invoices are audited manually in Excel by Pete and one coordinator; Pete said it takes "the better part of three days every month and we still miss things."
+- They currently use the carriers' portals plus an Excel workbook, with no TMS audit module.
+- Tara said accessorial charges are the biggest leak and that a consultant found 2.8% in overbilling last year on a one-time review.
+- Objection: Pete asked how Mossbank handles carriers that only send PDF invoices.
+- Tara wants the CFO, Miriam Oduya, to see the dispute dashboard before any decision.
+
+Next steps
+- Dan to run a demo for Tara, Pete and Miriam on Thursday December 3 at 2pm ET.
+- Pete to send three months of carrier invoices as a sample before the demo.
