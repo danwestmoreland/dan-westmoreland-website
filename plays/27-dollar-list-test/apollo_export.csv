@@ -1,0 +1,61 @@
+first_name,last_name,title,company,domain,email,employees,industry,country
+Nadia,Ishikawa,Controller,Ridgeway Dental Partners,ridgewaydental.example,nadia_ishikawa@ridgewaydental.example,420,Dental service organization,US
+Daniel,Dawson,Director of Accounting,Ridgeway Dental Partners,ridgewaydental.example,daniel_dawson@ridgewaydental.example,420,Dental service organization,US
+Ivan,Vasquez,VP Finance,Bluewater Fitness Clubs,bluewaterfitness.example,ivan.vasquez@bluewaterfitness.example,760,Fitness clubs,US
+Helen,Ishikawa,Assistant Controller,Bluewater Fitness Clubs,bluewaterfitness.example,helen_ishikawa@bluewaterfitness.example,760,Fitness clubs,US
+Paul,Rasmussen,Director of Accounting,Cartwright Equipment Rental,cartwrightrental.example,paul.rasmussen@cartwrightrental.example,310,Equipment rental,US
+Grace,Underwood,Corporate Controller,Cartwright Equipment Rental,cartwrightrental.example,gunderwood@cartwrightrental.example,310,Equipment rental,US
+Victor,Novak,Accounting Manager,Halden Logistics,haldenlogistics.example,victor.novak@haldenlogistics.example,890,Freight and logistics,US
+Beatriz,Zimmerman,VP Finance,Halden Logistics,haldenlogistics.example,beatriz.zimmerman@haldenlogistics.example,890,Freight and logistics,US
+Rachel,Thornton,Staff Accountant,Pinecrest Veterinary Group,pinecrestvet.example,rachel_thornton@pinecrestvet.example,540,Veterinary clinics,US
+Ben,Yates,VP Finance,Pinecrest Veterinary Group,pinecrestvet.example,ben.yates@pinecrestvet.example,540,Veterinary clinics,US
+Laura,Ishikawa,Corporate Controller,Marigold Restaurant Group,marigoldrg.example,lishikawa@marigoldrg.example,980,Restaurants,US
+Raj,Zimmerman,Assistant Controller,Stonebridge Staffing,stonebridgestaffing.example,rzimmerman@stonebridgestaffing.example,260,Staffing,US
+Grace,Mbeki,VP Finance,Ferncliff Urgent Care,ferncliffuc.example,gmbeki@ferncliffuc.example,470,Urgent care clinics,US
+Paul,Dawson,Accounting Manager,Ferncliff Urgent Care,ferncliffuc.example,paul.dawson@ferncliffuc.example,470,Urgent care clinics,US
+Monica,Dawson,Payroll Manager,Oakhurst Auto Collision,oakhurstcollision.example,mdawson@oakhurstcollision.example,350,Auto collision repair,US
+Daniel,Vasquez,AP Specialist,Lantern Coffee Roasters,lanterncoffee.example,daniel_vasquez@lanterncoffee.example,230,Cafe chain,US
+Carla,Quinn,Staff Accountant,Greyfield Physical Therapy,greyfieldpt.example,cquinn@greyfieldpt.example,610,Physical therapy clinics,US
+Kevin,Alvarez,Payroll Manager,Greyfield Physical Therapy,greyfieldpt.example,kalvarez@greyfieldpt.example,610,Physical therapy clinics,US
+Alan,Dawson,Corporate Controller,Summit Ridge Childcare,summitridgecc.example,alan@summitridgecc.example,720,Childcare centers,US
+Monica,Farrow,Controller,Summit Ridge Childcare,summitridgecc.example,monica@summitridgecc.example,720,Childcare centers,US
+Marcus,Farrow,VP Finance,Harbor Point Pharmacy,harborpointrx.example,marcus_farrow@harborpointrx.example,290,Pharmacy chain,US
+Daniel,Xiong,Controller,Harbor Point Pharmacy,harborpointrx.example,daniel.xiong@harborpointrx.example,290,Pharmacy chain,US
+Helen,Ellison,Accounting Manager,Kettleworth Labs,kettleworthlabs.example,helen_ellison@kettleworthlabs.example,380,Diagnostic labs,US
+Rachel,Pemberton,Director of Accounting,Redbarn Farm Supply,redbarnsupply.example,rpemberton@redbarnsupply.example,450,Farm supply retail,US
+Elena,Gallagher,Assistant Controller,Redbarn Farm Supply,redbarnsupply.example,egallagher@redbarnsupply.example,450,Farm supply retail,US
+James,Zimmerman,Controller,Clearwater Car Wash,clearwaterwash.example,james@clearwaterwash.example,330,Car wash chain,US
+Rachel,Jablonski,VP Finance,Northline Tire & Auto,northlinetire.example,rjablonski@northlinetire.example,510,Tire and auto service,US
+Chris,Vasquez,Director of Accounting,Wexley Senior Living,wexleyliving.example,chris@wexleyliving.example,940,Senior living,US
+Chris,Dawson,Corporate Controller,Brightwell Optometry,brightwelleyes.example,chris.dawson@brightwelleyes.example,270,Optometry clinics,US
+Jorge,Chakraborty,Accounting Manager,Copperleaf Dermatology,copperleafderm.example,jorge@copperleafderm.example,360,Dermatology clinics,US
+Kofi,Thornton,Accounting Manager,Tallgrass Self Storage,tallgrassstorage.example,kofi@tallgrassstorage.example,240,Self storage,US
+Ivan,Xiong,Assistant Controller,Ironwood Trucking,ironwoodtrucking.example,ivan.xiong@ironwoodtrucking.example,820,Trucking,US
+Nadia,Novak,VP Finance,Saltbox Mattress Co,saltboxmattress.example,nnovak@saltboxmattress.example,290,Mattress retail,US
+Hannah,Lindqvist,Director of Accounting,Ashby Home Health,ashbyhomehealth.example,hannah.lindqvist@ashbyhomehealth.example,660,Home health,US
+Jenna,Gallagher,Director of Accounting,Ashby Home Health,ashbyhomehealth.example,jgallagher@ashbyhomehealth.example,660,Home health,US
+Sofia,Farrow,Controller,Driftwood Hospitality,driftwoodhotels.example,sfarrow@driftwoodhotels.example,870,Hotels,US
+Yuki,Gallagher,Director of Accounting,Driftwood Hospitality,driftwoodhotels.example,ygallagher@driftwoodhotels.example,870,Hotels,US
+Omar,Okafor,Corporate Controller,Quarry Hill Fitness,quarryhillfit.example,ookafor@quarryhillfit.example,410,Fitness clubs,US
+Beatriz,Brodeur,Corporate Controller,Belmont Hearing Centers,belmonthearing.example,beatriz.brodeur@belmonthearing.example,250,Audiology clinics,US
+Grace,Chakraborty,Controller,Fox Hollow Pet Resorts,foxhollowpets.example,gchakraborty@foxhollowpets.example,300,Pet boarding,US
+Fatima,Novak,Corporate Controller,Fox Hollow Pet Resorts,foxhollowpets.example,fnovak@foxhollowpets.example,300,Pet boarding,US
+Marcus,Bennett,VP Finance,Granite Peak Outfitters,granitepeak.example,mbennett@granitepeak.example,390,Outdoor retail,US
+Marcus,Zimmerman,Accounting Manager,Willowmere Pediatrics,willowmerepeds.example,marcus_zimmerman@willowmerepeds.example,480,Pediatric clinics,US
+Sofia,Novak,Payroll Manager,Willowmere Pediatrics,willowmerepeds.example,sofia_novak@willowmerepeds.example,480,Pediatric clinics,US
+Maria,Mbeki,Corporate Controller,Cobalt Printing,cobaltprint.example,maria.mbeki@cobaltprint.example,220,Commercial printing,US
+Paul,Chakraborty,Staff Accountant,Cobalt Printing,cobaltprint.example,paul_chakraborty@cobaltprint.example,220,Commercial printing,US
+Jorge,Mbeki,Controller,Everly Bridal,everlybridal.example,jmbeki@everlybridal.example,210,Bridal retail,US
+Noah,Castellano,VP Finance,Everly Bridal,everlybridal.example,ncastellano@everlybridal.example,210,Bridal retail,US
+Raj,Okafor,Assistant Controller,Hartwell Ambulance,hartwellems.example,raj.okafor@hartwellems.example,570,Ambulance services,US
+Alan,Jablonski,Corporate Controller,Lakeshore Dialysis,lakeshoredialysis.example,ajablonski@lakeshoredialysis.example,690,Dialysis centers,US
+Tessa,Jablonski,VP Finance,Meadowbrook Lawn & Pest,meadowbrooklp.example,tessa.jablonski@meadowbrooklp.example,440,Lawn and pest services,US
+Marcus,Lindqvist,Assistant Controller,Meadowbrook Lawn & Pest,meadowbrooklp.example,marcus.lindqvist@meadowbrooklp.example,440,Lawn and pest services,US
+Omar,Jablonski,Director of Accounting,Thistle & Pine Bakeries,thistlepine.example,omar.jablonski@thistlepine.example,260,Bakery chain,US
+Jorge,Quinn,Assistant Controller,Vantage Point Imaging,vantageimaging.example,jorge@vantageimaging.example,350,Imaging centers,US
+Carla,Ellison,Accounting Manager,Vantage Point Imaging,vantageimaging.example,carla@vantageimaging.example,350,Imaging centers,US
+Sofia,Whitaker,VP Finance,Yardley Appliance,yardleyappliance.example,sofia.whitaker@yardleyappliance.example,280,Appliance retail,US
+Derek,Dawson,Director of Accounting,Yardley Appliance,yardleyappliance.example,derek.dawson@yardleyappliance.example,280,Appliance retail,US
+Carla,Xiong,Controller,Zephyr Charter Schools,zephyrcharter.example,carla_xiong@zephyrcharter.example,910,Charter schools,US
+Aisha,Quinn,Director of Accounting,Arbor Day Nurseries,arbordaynurseries.example,aisha.quinn@arbordaynurseries.example,320,Garden centers,US
+Victor,Mbeki,Assistant Controller,Bramblewood Daycare,bramblewood.example,victor.mbeki@bramblewood.example,230,Childcare centers,US

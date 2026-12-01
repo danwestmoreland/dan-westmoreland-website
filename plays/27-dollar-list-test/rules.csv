@@ -1,0 +1,15 @@
+rule,value
+icp_titles,"Controller|VP Finance|Director of Accounting|Accounting Manager"
+icp_employees_min,200
+icp_employees_max,1000
+icp_countries,US
+source_a_name,Apollo free
+source_a_cost_per_month,0
+source_a_file,apollo_export.csv
+source_b_name,MoltSets
+source_b_cost_per_month,27
+source_b_file,moltsets_export.csv
+verifier_cost_per_email,0.005
+verifier_runs_on,"valid-looking and catch-all rows only; no_mx rows never reach it"
+hold_catch_all,yes
+probe_fixture,probe_results.csv

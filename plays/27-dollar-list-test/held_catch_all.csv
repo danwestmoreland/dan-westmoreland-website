@@ -1,0 +1,17 @@
+email,first_name,last_name,title,company,domain,employees,industry,source,verdict
+alan@goldcrestortho.example,Alan,Alvarez,Corporate Controller,Goldcrest Orthodontics,goldcrestortho.example,270,Orthodontics,MoltSets,catch_all
+ben.yates@pinecrestvet.example,Ben,Yates,VP Finance,Pinecrest Veterinary Group,pinecrestvet.example,540,Veterinary clinics,Apollo free+MoltSets,catch_all
+chris.dawson@brightwelleyes.example,Chris,Dawson,Corporate Controller,Brightwell Optometry,brightwelleyes.example,270,Optometry clinics,Apollo free,catch_all
+chris.yates@ironwoodtrucking.example,Chris,Yates,Assistant Controller,Ironwood Trucking,ironwoodtrucking.example,820,Trucking,MoltSets,catch_all
+greg@clearwaterwash.example,Greg,Delgado,Assistant Controller,Clearwater Car Wash,clearwaterwash.example,330,Car wash chain,MoltSets,catch_all
+hannah.lindqvist@ashbyhomehealth.example,Hannah,Lindqvist,Director of Accounting,Ashby Home Health,ashbyhomehealth.example,660,Home health,Apollo free,catch_all
+hannah@clearwaterwash.example,Hannah,Alvarez,Accounting Manager,Clearwater Car Wash,clearwaterwash.example,330,Car wash chain,MoltSets,catch_all
+helen_ishikawa@bluewaterfitness.example,Helen,Ishikawa,Assistant Controller,Bluewater Fitness Clubs,bluewaterfitness.example,760,Fitness clubs,Apollo free+MoltSets,catch_all
+ivan.vasquez@bluewaterfitness.example,Ivan,Vasquez,VP Finance,Bluewater Fitness Clubs,bluewaterfitness.example,760,Fitness clubs,Apollo free,catch_all
+ivan.xiong@ironwoodtrucking.example,Ivan,Xiong,Assistant Controller,Ironwood Trucking,ironwoodtrucking.example,820,Trucking,Apollo free,catch_all
+james@clearwaterwash.example,James,Zimmerman,Controller,Clearwater Car Wash,clearwaterwash.example,330,Car wash chain,Apollo free+MoltSets,catch_all
+jenna.gallagher@ashbyhomehealth.example,Jenna,Gallagher,Director of Accounting,Ashby Home Health,ashbyhomehealth.example,660,Home health,MoltSets,catch_all
+jgallagher@ashbyhomehealth.example,Jenna,Gallagher,Director of Accounting,Ashby Home Health,ashbyhomehealth.example,660,Home health,Apollo free,catch_all
+leah@goldcrestortho.example,Leah,Alvarez,Controller,Goldcrest Orthodontics,goldcrestortho.example,270,Orthodontics,MoltSets,catch_all
+marcus_zimmerman@willowmerepeds.example,Marcus,Zimmerman,Accounting Manager,Willowmere Pediatrics,willowmerepeds.example,480,Pediatric clinics,Apollo free+MoltSets,catch_all
+wei@clearwaterwash.example,Wei,Ellison,Accounting Manager,Clearwater Car Wash,clearwaterwash.example,330,Car wash chain,MoltSets,catch_all

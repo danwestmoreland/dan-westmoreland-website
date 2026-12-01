@@ -71,6 +71,21 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://danwestmoreland.com/plays/27-dollar-list-test/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://danwestmoreland.com/plays/research-skill-file/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://danwestmoreland.com/plays/post-call-draft/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://danwestmoreland.com/newsletter/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The $27 list test - GTM Play No. 8 - Dan Westmoreland</title>
+  <meta name="description" content="Pull the same ICP from two contact databases, one free and one at $27 a month, dedupe, run the free checks, pay a verifier only for the survivors, and read one scorecard per source before the first send. Two fake exports, the probe results, and the real script." />
+  <meta property="og:title" content="The $27 list test - GTM Play No. 8 - Dan Westmoreland" />
+  <meta property="og:description" content="Bounce rate as a number you read before the campaign, not after. Two databases, one ICP, one scorecard. Built with a mock." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://danwestmoreland.com/plays/27-dollar-list-test/" />
+  <meta property="og:image" content="https://danwestmoreland.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://danwestmoreland.com/og-image.png" />
+  <link rel="canonical" href="https://danwestmoreland.com/plays/27-dollar-list-test/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://danwestmoreland.com/#dan",
+  "name": "Dan Westmoreland",
+  "url": "https://danwestmoreland.com/",
+  "image": "https://danwestmoreland.com/dan-westmoreland.jpg",
+  "jobTitle": "Fractional marketing leader and GTM engineer",
+  "description": "Fractional marketing leader and GTM engineer for B2B software companies. Ten years running demand generation as a VP and Head of at software companies. Builds inbound engines, outbound systems, and AI SDRs. Based in Atlanta, Georgia.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Atlanta",
+    "addressRegion": "GA",
+    "addressCountry": "US"
+  },
+  "email": "mailto:dan@danwestmoreland.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/danwestmoreland/"
+  ],
+  "knowsAbout": [
+    "GTM engineering",
+    "Demand generation",
+    "Fractional CMO",
+    "AI SDR",
+    "Outbound email systems",
+    "Clay",
+    "HubSpot",
+    "B2B SaaS marketing"
+  ],
+  "alumniOf": [
+    {
+      "@type": "Organization",
+      "name": "Marketo"
+    },
+    {
+      "@type": "Organization",
+      "name": "Deputy"
+    },
+    {
+      "@type": "Organization",
+      "name": "Fountain"
+    },
+    {
+      "@type": "Organization",
+      "name": "Northpass"
+    },
+    {
+      "@type": "Organization",
+      "name": "Movable Ink"
+    },
+    {
+      "@type": "Organization",
+      "name": "Curve Dental"
+    }
+  ]
+}
+  </script>
+  <style>
+    .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 0 0 24px; }
+    .flow div { background: var(--bg-elev); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 12px; font-size: 14px; }
+    .flow b { display: block; font-weight: 600; margin-bottom: 4px; }
+    .flow small { color: var(--ink-soft); }
+    .rules { width: 100%; border-collapse: collapse; font-size: 15px; margin: 0 0 22px; }
+    .rules th, .rules td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+    .rules th { font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+    .rules td.y { color: #1D7A4A; font-weight: 600; }
+    .rules td.n { color: var(--ink-soft); }
+    .rules td.r { color: var(--accent); font-weight: 600; }
+    .mail { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; margin: 0 0 22px; font-size: 15px; line-height: 1.55; }
+    .mail .h { font-size: 13px; color: var(--ink-soft); margin-bottom: 6px; }
+    .mail.no { border-left-color: var(--rule); color: var(--ink-soft); }
+    .dateline { font-size: 14px; color: var(--ink-soft); margin-top: 14px; }
+    @media (max-width: 760px) { .flow { grid-template-columns: 1fr; } .rules { font-size: 14px; } }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="wordmark" href="/"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><g id="m" transform="translate(14 81) scale(0.044286 -0.044286) translate(19 0)"><path d="M-19 7Q-19 11 -16.5 13.0Q-14 15 -7 16L79 26Q98 28 108.5 34.0Q119 40 126.0 51.0Q133 62 137 79Q154 137 176.5 220.0Q199 303 226.5 402.0Q254 501 283.0 607.0Q312 713 340.5 818.5Q369 924 395.5 1020.0Q422 1116 443.0 1194.0Q464 1272 477 1324Q484 1348 477.0 1358.5Q470 1369 445 1372L356 1384Q346 1386 342.5 1388.0Q339 1390 339 1394Q339 1397 342.0 1398.5Q345 1400 351 1400H879Q1005 1400 1107.0 1358.0Q1209 1316 1276.5 1231.5Q1344 1147 1367.5 1021.0Q1391 895 1361 726Q1332 566 1259.0 433.5Q1186 301 1074.5 204.0Q963 107 818.5 53.5Q674 0 501 0H-8Q-14 0 -16.5 2.0Q-19 4 -19 7ZM510 18Q607 18 699.5 62.0Q792 106 872.5 195.5Q953 285 1014.5 421.0Q1076 557 1113 739Q1146 908 1141.0 1030.0Q1136 1152 1101.0 1230.5Q1066 1309 1007.5 1346.5Q949 1384 873 1384H791Q763 1384 740.5 1364.5Q718 1345 706 1300Q690 1243 668.5 1165.0Q647 1087 622.0 995.5Q597 904 571.0 807.0Q545 710 518.5 612.5Q492 515 468.0 426.0Q444 337 424.0 261.5Q404 186 390 133Q374 76 388.0 47.0Q402 18 446 18Z" fill="currentColor"/></g><circle cx="83" cy="75" r="7.5" fill="var(--accent)"/></svg><span>Dan Westmoreland</span></a>
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('.site-header');h.classList.toggle('menu-open');this.setAttribute('aria-expanded',h.classList.contains('menu-open'))"><svg class="ic-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="ic-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <nav>
+      <div class="nav-dd nav-mega"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false" onclick="var p=this.parentNode;p.classList.toggle('open');this.setAttribute('aria-expanded',p.classList.contains('open'))">Who I help <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3.5 5 7.5 9 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dd-menu mega"><a href="/for/founders/"><b>Founders and CEOs</b><span>You're running marketing yourself and the pipeline number doesn't wait. I take the seat until your hire starts.</span><em>Operator retainer →</em></a><a href="/for/sales-leaders/"><b>Sales leaders</b><span>Eight years carrying a bag, then I built the inbound engine. Signals your reps can call today.</span><em>AI SDR Install →</em></a><a href="/for/growth-marketers/"><b>Demand gen and growth</b><span>I've had your job at five companies. Clay, HubSpot, and AI workflows built with you, not for you.</span><em>Builds and audits →</em></a><a href="/for/revops/"><b>RevOps</b><span>Outbound infrastructure, CRM sync, and intent routing that your sales team actually uses.</span><em>Outbound Engine →</em></a></div></div>
+      <a href="/services/">Services</a>
+      <a href="/work/">Work</a>
+      <a href="/pricing/">Pricing</a>
+      <div class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false" onclick="var p=this.parentNode;p.classList.toggle('open');this.setAttribute('aria-expanded',p.classList.contains('open'))">Resources <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3.5 5 7.5 9 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dd-menu"><a href="/plays/">Plays <span>One built system a week</span></a><a href="/writing/">Writing <span>Essays on GTM and AI</span></a><a href="/newsletter/">Newsletter <span>Get the weekly play by email</span></a><a href="/speaking/">Speaking <span>Keynotes, podcasts, team sessions</span></a></div></div>
+      <a href="/book/" class="nav-cta">Book a call</a>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <section class="page-hero" style="padding-bottom:40px">
+      <p class="eyebrow"><a href="/plays/">Plays</a> · No. 8 · November 17, 2026</p>
+      <h1>The $27 <em>list test</em>.</h1>
+      <p class="lede">Most bounce rates are discovered after the campaign. The inbox is warm, the sequence is live, and on day four the sequencer tells you a tenth of the list never existed. This play pulls the same ICP from two contact databases, one free and one that costs $27 a month, dedupes them, runs the free checks, pays a verifier only for the rows that survive, and prints one scorecard per source before anything is sent. Which database you pay for becomes an A/B with a result instead of an opinion.</p>
+      <div class="play-meta"><span><b>For:</b> a founder or first marketing hire about to start cold email, with no idea whether the list will bounce 2 percent or 12</span><span><b>Stack:</b> Apollo free, MoltSets, n8n, a Python script, a per-email verifier, Smartlead, HubSpot free</span><span><b>Cost:</b> $27/month for the second database, plus about half a cent per verified row</span><span><b>Build time:</b> about four hours, plus an afternoon waiting on exports</span></div>
+    </section>
+
+    <section style="padding-top:0;border-top:0">
+      <div class="play-article">
+        <h2>The play</h2>
+        <p>Every contact database says its data is accurate. None of them put a number next to your list. So the usual way to find out is to send, watch the bounce column, and apologize to your domain. By the time Smartlead shows 9 percent bounces you have already spent the reputation you spent two weeks warming up.</p>
+        <p>The reason this is worth an issue now is that the data market moved. Apollo turned catch-all domain protection on by default this fall, which quietly shrinks the exportable list. And in late October the founder of RB2B launched MoltSets, a contact database at $27 a month with unlimited exports, and said out loud that he is going after Apollo's data business. I have no idea yet whether it is good. Neither does anyone else, including the people posting about it. That is the point: the only way to know is to test it against what you already use, on your own ICP, with a verifier in the loop.</p>
+        <p>So the play is a controlled test. One ICP filter, written down before you open either tool. The same number of rows exported from each. One script that filters both to the ICP, normalises and dedupes, does the free checks (syntax, MX, catch-all), sends only the survivors to a paid verifier, and prints a scorecard: rows found, rows actually in the ICP, rows unique to that source, valid, catch-all, dead, and cost per valid contact. Then the sequencer only ever sees the verified file. Bounce rate becomes something you read on Monday, not something you discover on Thursday.</p>
+
+        <h2>Who it's for</h2>
+        <ul>
+          <li>You are about to start cold email on three warmed inboxes and the list is the last unknown. A bad list is the fastest way to waste the warmup.</li>
+          <li>You are on Apollo's free plan, the export cap is biting, and someone is telling you to pay $99 a seat. This is how you decide with a number.</li>
+          <li>You already pay for data and nobody has ever measured it. Run this once a month and the scorecard tells you when a source goes stale.</li>
+          <li>You are a one-person GTM team. The whole thing is one script and one workflow, and it runs the same way on 60 rows and 6,000.</li>
+        </ul>
+
+        <h2>The build</h2>
+        <div class="flow">
+          <div><b>1. One ICP</b><small>Titles, size band, country, written down before either tool is opened</small></div>
+          <div><b>2. Two exports</b><small>The same count from each source, with a source column</small></div>
+          <div><b>3. Free checks</b><small>Filter to ICP, normalise, dedupe, syntax, MX, catch-all probe</small></div>
+          <div><b>4. Paid verify</b><small>Only the rows that passed; no_mx rows never cost a cent</small></div>
+          <div><b>5. Scorecard and send</b><small>One line per source; the sequencer gets the verified file only</small></div>
+        </div>
+        <div class="play-stack">
+          <h3>Stack</h3>
+          <table>
+            <tr><td>Source A</td><td>Apollo free. Exports are capped on the free plan, so 300 rows takes a few sessions. Catch-all protection is on by default, which already removes some rows before you see them.</td></tr>
+            <tr><td>Source B</td><td>MoltSets, $27/month, unlimited exports per the founder's post. Treat every claim about it as a claim; the script is the test.</td></tr>
+            <tr><td>Merge and checks</td><td>n8n self-hosted (free) to merge, normalise and dedupe, or the script alone. MX lookups and the catch-all probe are free DNS and SMTP calls with a per-domain cache and a delay, so you do not get greylisted.</td></tr>
+            <tr><td>Verifier</td><td>Any per-email verifier. The mock prices it at half a cent a row; put your verifier's real price in rules.csv. It only runs on rows that passed the free checks.</td></tr>
+            <tr><td>CRM and send</td><td>HubSpot free holds the verified contacts with the source as a property. Smartlead ($39/month) enrolls from a HubSpot list, never from a raw export. Catch-all rows go to a separate low-volume campaign or get held.</td></tr>
+          </table>
+        </div>
+        <ol>
+          <li><strong>Write the ICP as a filter both tools can run identically.</strong> Title list, employee band, country, industry. For Thornbury in the mock: Controller, VP Finance, Director of Accounting or Accounting Manager, 200 to 1,000 people, US. Put it in rules.csv first so neither tool gets a friendlier query.</li>
+          <li><strong>Export the same count from each.</strong> 300 in real life, 60 each in the mock. Save each with a source column. Do not clean anything by hand; the script needs to see what the database actually gave you.</li>
+          <li><strong>Filter both to the ICP.</strong> Every database pads a title search. Count what came back off-ICP per source, because a source that gives you 60 rows of which 11 are Staff Accountants is not giving you 60 rows.</li>
+          <li><strong>Normalise and dedupe on email.</strong> Lowercase, strip plus-tags, merge. Keep the set of sources each address came from. Shared rows are your control group: both databases agree, so a bounce there is on the domain, not the database.</li>
+          <li><strong>Run the free checks.</strong> Syntax, then MX per domain (cached), then a catch-all probe per domain with a delay. A domain with no MX is dead and never reaches the verifier. A catch-all domain accepts everything, so no verifier can tell you much; hold those rows.</li>
+          <li><strong>Pay to verify what is left.</strong> Only MX-passing rows go to the verifier. Record the verdict and the cost. This is usually a tenth of what verifying the raw exports would cost.</li>
+          <li><strong>Read the scorecard and look at the conflicts.</strong> The interesting rows are the people both databases have under different addresses. One of them verifies and one does not, and that tells you which source's pattern guessing is stale for that domain.</li>
+          <li><strong>Send from the verified file only, then re-run monthly.</strong> Push send_list.csv to HubSpot with the source property, enroll from a HubSpot list, and add a row to the scorecard every month. The second month is when you actually know which source to pay for.</li>
+        </ol>
+
+        <h2>The mock</h2>
+        <p>Made-up company: Thornbury, lease accounting software for mid-market companies with a lot of locations and a controller who still tracks leases in a spreadsheet. The ICP is finance leaders at 200 to 1,000 person companies in dental groups, clinics, fitness clubs, restaurants, rental fleets and the like. Two fake exports of 60 rows each, with the overlap and the pattern disagreements you get in real life, and a recorded set of probe and verifier results, because the domains are .example and there is nothing real to look up. Run through the real script.</p>
+        <h3>The rules in the mock</h3>
+        <table class="rules">
+          <tr><th>Rule</th><th>Value</th><th>Why</th></tr>
+          <tr><td>ICP titles</td><td>Controller, VP Finance, Director of Accounting, Accounting Manager</td><td>The people who own the lease schedule</td></tr>
+          <tr><td>Employees</td><td>200 to 1,000</td><td>Enough leases to hurt, no in-house system yet</td></tr>
+          <tr><td>Source A cost</td><td class="y">$0/month</td><td>Apollo free; the cost is the export cap and your time</td></tr>
+          <tr><td>Source B cost</td><td>$27/month</td><td>MoltSets, as advertised on launch</td></tr>
+          <tr><td>Verifier</td><td>$0.005 per row</td><td>Illustrative; put your verifier's price in</td></tr>
+          <tr><td>Catch-all rows</td><td class="r">held</td><td>No verifier can vouch for them; they get their own low-volume sequence</td></tr>
+        </table>
+        <h3>One verified contact, one held one</h3>
+        <div class="mail">
+          <div class="h">Aisha Quinn, Director of Accounting, Arbor Day Nurseries · 320 people, 14 garden centers · in both sources, verified valid · step 1 of 3</div>
+          <div>Aisha, fourteen garden centers usually means fourteen leases with different renewal dates and one spreadsheet that someone updates at year end. If that is you, I built Thornbury for exactly that spreadsheet. Would it be worth 20 minutes to see the ASC 842 schedule it produces from your lease PDFs? If the leases are already in a system, tell me which and I will stop.</div>
+        </div>
+        <div class="mail no">
+          <div class="h">Ben Yates, VP Finance, Pinecrest Veterinary Group · 540 people · in both sources, domain is catch-all · held, plain-text sequence, one email a day from one inbox</div>
+          <div>Ben, quick one. If you are the person who keeps the lease schedule for the Pinecrest clinics, I would like to show you something that takes it off your plate. If not, no reply needed and I will not follow up.</div>
+        </div>
+        <p>In the mock, 120 exported rows became 85 unique addresses in the ICP. The verifier ran on 82 of them for 41 cents. Apollo's rows verified at 66 percent valid and 17 percent dead; MoltSets at 59 percent and 20 percent, but a third of what it found Apollo did not have. Three people appear in both under different addresses, and the sources split the verifications one each. Those numbers are invented to make the table readable. The only numbers that matter are the ones your exports produce, and the script does not care which source wins.</p>
+        <p>The files:</p>
+        <ul>
+          <li><a href="/plays/27-dollar-list-test/rules.csv">rules.csv</a>, the ICP filter, what each source costs, what the verifier costs</li>
+          <li><a href="/plays/27-dollar-list-test/apollo_export.csv">apollo_export.csv</a> and <a href="/plays/27-dollar-list-test/moltsets_export.csv">moltsets_export.csv</a>, 60 fake rows each, same ICP, with the overlap and the pattern disagreements</li>
+          <li><a href="/plays/27-dollar-list-test/probe_results.csv">probe_results.csv</a>, what the MX lookup, catch-all probe and verifier returned for each address</li>
+          <li><a href="/plays/27-dollar-list-test/listtest.py">listtest.py</a>, the filter, the dedupe, the free checks, the paid verify, the scorecard, and the two files you send from</li>
+          <li><a href="/plays/27-dollar-list-test/send_list.csv">send_list.csv</a> and <a href="/plays/27-dollar-list-test/held_catch_all.csv">held_catch_all.csv</a>, what the script wrote</li>
+        </ul>
+<pre><code>python3 listtest.py
+# 85 unique addresses in the ICP after dedupe; 19 appear in both sources
+# verifier ran on 82 rows at $0.005 = $0.41
+
+source       exported off-ICP in ICP unique valid catch-all dead valid % dead % $/valid
+Apollo free        60       7     53     34    35         9    9     66%    17%    0.01
+MoltSets           60       9     51     32    30        11   10     59%    20%    0.91
+
+# 3 people where the two sources gave different addresses for the same name:
+   Jenna Gallagher @ ashbyhomehealth.example
+      jgallagher@ashbyhomehealth.example               Apollo free        -&gt; catch_all
+      jenna.gallagher@ashbyhomehealth.example          MoltSets           -&gt; catch_all
+   Carla Xiong @ zephyrcharter.example
+      carla_xiong@zephyrcharter.example                Apollo free        -&gt; invalid
+      cxiong@zephyrcharter.example                     MoltSets           -&gt; valid
+   Victor Mbeki @ bramblewood.example
+      victor.mbeki@bramblewood.example                 Apollo free        -&gt; valid
+      victor_mbeki@bramblewood.example                 MoltSets           -&gt; invalid
+
+# send_list.csv: 53 verified addresses, tagged with the source that had them
+# held_catch_all.csv: 16 catch-all domains, held for the low-volume sequence
+# 16 dead addresses never reach the sequencer (19% of the deduped list)</code></pre>
+
+        <h2>What breaks</h2>
+        <p><strong>The catch-all probe gets you greylisted.</strong> Hammer one mail provider with SMTP probes and it stops answering, and now everything looks catch-all. Cache per domain, probe once per domain, and put a delay between probes. In the mock that logic is a fixture; in yours it is the part to get right first.</p>
+        <p><strong>The free export cap turns a two-hour test into a week.</strong> Apollo free lets you export a little at a time. Plan for several sessions, or accept 100 rows per source for the first run. The scorecard works at 100; it just has wider error bars.</p>
+        <p><strong>The new database is bad this month and fine next month.</strong> MoltSets' founder has promised re-validation of every address every seven days from December 1. Quality on launch week says little about quality in February. That is why step 8 exists: the second month's row is the one you decide on.</p>
+        <p><strong>The vendor's number ends up in your issue.</strong> Match rates and accuracy claims in this play came from the vendors' own posts. Label them as theirs. Your scorecard is the only number you can stand behind.</p>
+        <p><strong>You send from the raw export anyway.</strong> Someone uploads the Apollo CSV straight to Smartlead because it was faster. Make the HubSpot list the only thing the sequencer can enroll from and the shortcut stops existing.</p>
+
+        <h2>Copy it</h2>
+        <p>Take the files and run the script as-is to see the scorecard. Then put your own ICP in rules.csv, export the same count from the two sources you want to compare, wire your verifier into the probe function, and run it on your rows before you run a campaign on them. If you want the whole stack this feeds, domains, warmed inboxes and a sequencer, set up and tested together, that is the <a href="/offers/outbound-engine">Outbound Engine</a>.</p>
+
+        <div class="play-cta">
+          <h2>One play like this, every week.</h2>
+          <p>The email gets the build files and the mock before they go on the site. No pitch in it.</p>
+          <a class="btn" href="/newsletter/">Get the weekly play →</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Dan Westmoreland</p>
+    <p>
+      <a href="/services/">Services</a> ·
+      <a href="/work/">Work</a> ·
+      <a href="/pricing/">Pricing</a> ·
+      <a href="/writing/">Writing</a> ·
+      <a href="/plays/">Plays</a> ·
+      <a href="/newsletter/">Newsletter</a> ·
+      <a href="https://www.linkedin.com/in/danwestmoreland/">LinkedIn</a> ·
+      <a href="mailto:dan@danwestmoreland.com">Email</a> ·
+      <a href="/privacy/">Privacy</a>
+    </p>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+<script>(function(){var h=document.querySelector('.site-header');if(!h)return;var t=false;function u(){var s=window.scrollY>24;if(s!==t){t=s;h.classList.toggle('is-stuck',s);}}window.addEventListener('scroll',u,{passive:true});u();})();</script>
+</body>
+</html>

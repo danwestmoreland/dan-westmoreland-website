@@ -1,0 +1,10 @@
+rule,value
+run_date,2026-12-01
+booking_link,https://cal.com/mossbank/next-step
+stage_on_agreed_meeting,Demo scheduled
+stage_otherwise,unchanged
+task_due_when_no_date,3 business days
+not_now_task,first business day of the month they named
+weekly_check_window_days,14
+slack_channel,#deals
+sender,Dan at Mossbank
