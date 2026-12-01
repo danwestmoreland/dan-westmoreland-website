@@ -1,0 +1,51 @@
+name: Weekly job signals
+
+# Mondays 10:30 UTC (05:30 ET in winter, 06:30 ET in summer), ahead of the
+# 07:32 ET Claude task that uploads the queue to Smartlead through Chrome.
+on:
+  schedule:
+    - cron: "30 10 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Scan job boards
+        run: python3 tools/job-signals/signals.py
+
+      - name: Build the Smartlead queue
+        env:
+          APOLLO_API_KEY: ${{ secrets.APOLLO_API_KEY }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/queue"
+          if [ -z "$APOLLO_API_KEY" ]; then
+            echo "APOLLO_API_KEY secret is not set; dry run only." | tee "$RUNNER_TEMP/queue/NO_APOLLO_KEY.txt"
+            python3 tools/job-signals/enroll.py --dry-run --out "$RUNNER_TEMP/queue"
+          else
+            python3 tools/job-signals/enroll.py --out "$RUNNER_TEMP/queue"
+          fi
+
+      # Lead files (names, emails) never enter the repo: it is public.
+      - name: Keep the queue as a private artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: job-signals-queue
+          path: ${{ runner.temp }}/queue
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Commit scan results
+        run: |
+          cd tools/job-signals
+          git config user.name "job-signals bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add signals.csv seen.json companies.csv enrolled.json
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "Weekly job signals $(date -u +%F)"
+          git push

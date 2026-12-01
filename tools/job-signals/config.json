@@ -1,0 +1,39 @@
+{
+  "_comment": "Lane map for enroll.py. signal -> which Smartlead campaign and which buyer titles to look for (first match wins, in order). Campaign ids from outbound-setup-log.md; verify in Smartlead if an upload lands in the wrong lane.",
+  "lanes": {
+    "marketing_leader": {
+      "lane": "2",
+      "lane_name": "Empty seat (founders)",
+      "smartlead_campaign_id": "4251895",
+      "titles": ["Chief Executive Officer", "CEO", "Founder", "Co-Founder", "Cofounder", "President", "Chief Operating Officer", "COO"],
+      "seniorities": ["founder", "owner", "c_suite"]
+    },
+    "sdr": {
+      "lane": "4",
+      "lane_name": "Sales leaders (AI SDR)",
+      "smartlead_campaign_id": "4251792",
+      "titles": ["Chief Revenue Officer", "CRO", "VP Sales", "Vice President of Sales", "SVP Sales", "Head of Sales", "VP Revenue", "Head of Revenue", "Chief Executive Officer", "CEO", "Founder"],
+      "seniorities": ["c_suite", "vp", "head", "founder", "owner"]
+    },
+    "sales_leader": {
+      "lane": "4",
+      "lane_name": "Sales leaders (AI SDR)",
+      "smartlead_campaign_id": "4251792",
+      "titles": ["Chief Executive Officer", "CEO", "Founder", "Co-Founder", "Chief Operating Officer", "Chief Revenue Officer"],
+      "seniorities": ["founder", "owner", "c_suite"]
+    },
+    "ops": {
+      "lane": "1",
+      "lane_name": "Gap (marketers)",
+      "smartlead_campaign_id": "4251869",
+      "titles": ["VP Marketing", "Vice President of Marketing", "Head of Marketing", "Chief Marketing Officer", "CMO", "Director of Marketing", "VP Revenue Operations", "Head of Revenue Operations", "Director of Demand Generation", "Chief Executive Officer", "CEO", "Founder"],
+      "seniorities": ["c_suite", "vp", "head", "director", "founder", "owner"]
+    }
+  },
+  "size_gate": {"min_employees": 20, "max_employees": 500, "enabled": true},
+  "us_ca_only": true,
+  "exclude_company_patterns": ["battery ventures", "anonymous health", "curve dental", "hubspot", "\\bslb\\b", "schlumberger", "cvent", "boomi", "\\bfis\\b", "avionte", "purdue", "ventures", "capital", "partners", "equity"],
+  "exclude_domains": ["anonymoushealth.com", "curvedental.com", "hubspot.com", "slb.com", "cvent.com", "boomi.com", "fisglobal.com", "avionte.com", "purdue.edu"],
+  "acquired_patterns": ["a .* company", "part of ", "acquired by", "now part of", "subsidiary of"],
+  "one_per_company_days": 30
+}
