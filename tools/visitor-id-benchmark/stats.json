@@ -1,0 +1,298 @@
+{
+ "scanned": 1600,
+ "reachable": 1481,
+ "unreachable": 119,
+ "any": {
+  "k": 492,
+  "n": 1481,
+  "pct": 33.2,
+  "moe": 2.4
+ },
+ "none": {
+  "k": 989,
+  "n": 1481,
+  "pct": 66.8,
+  "moe": 2.4
+ },
+ "groupA": {
+  "k": 183,
+  "n": 717,
+  "pct": 25.5,
+  "moe": 3.2
+ },
+ "groupC": {
+  "k": 309,
+  "n": 764,
+  "pct": 40.4,
+  "moe": 3.5
+ },
+ "size": {
+  "a": {
+   "k": 4,
+   "n": 21,
+   "pct": 19.0,
+   "moe": 16.8
+  },
+  "b": {
+   "k": 153,
+   "n": 581,
+   "pct": 26.3,
+   "moe": 3.6
+  },
+  "c": {
+   "k": 304,
+   "n": 807,
+   "pct": 37.7,
+   "moe": 3.3
+  },
+  "d": {
+   "k": 31,
+   "n": 72,
+   "pct": 43.1,
+   "moe": 11.4
+  }
+ },
+ "person": {
+  "k": 264,
+  "n": 1481,
+  "pct": 17.8,
+  "moe": 1.9
+ },
+ "company_only": {
+  "k": 228,
+  "n": 1481,
+  "pct": 15.4,
+  "moe": 1.8
+ },
+ "multi": {
+  "k": 189,
+  "n": 1481,
+  "pct": 12.8,
+  "moe": 1.7
+ },
+ "multi_of_users": {
+  "k": 189,
+  "n": 492,
+  "pct": 38.4,
+  "moe": 4.3
+ },
+ "three_plus": {
+  "k": 72,
+  "n": 1481,
+  "pct": 4.9,
+  "moe": 1.1
+ },
+ "tools": [
+  [
+   "RB2B",
+   203
+  ],
+  [
+   "Leadfeeder (Dealfront)",
+   85
+  ],
+  [
+   "6sense",
+   66
+  ],
+  [
+   "ZoomInfo WebSights",
+   62
+  ],
+  [
+   "Apollo visitor tracking",
+   49
+  ],
+  [
+   "Vector",
+   45
+  ],
+  [
+   "Clearbit",
+   38
+  ],
+  [
+   "Factors.ai",
+   37
+  ],
+  [
+   "Warmly",
+   32
+  ],
+  [
+   "Unify",
+   29
+  ],
+  [
+   "Instantly visitors",
+   25
+  ],
+  [
+   "Common Room",
+   24
+  ],
+  [
+   "Snitcher",
+   22
+  ],
+  [
+   "Demandbase",
+   17
+  ],
+  [
+   "Reo.dev",
+   13
+  ],
+  [
+   "Koala",
+   8
+  ],
+  [
+   "Albacross",
+   6
+  ],
+  [
+   "Lead Forensics",
+   5
+  ],
+  [
+   "Visitor Queue",
+   5
+  ],
+  [
+   "Leadinfo",
+   4
+  ],
+  [
+   "Happierleads",
+   2
+  ]
+ ],
+ "via_gtm_only": {
+  "k": 246,
+  "n": 492,
+  "pct": 50.0,
+  "moe": 4.4
+ },
+ "ctx": {
+  "Google Analytics": {
+   "k": 1145,
+   "n": 1481,
+   "pct": 77.3,
+   "moe": 2.1
+  },
+  "Google Tag Manager": {
+   "k": 929,
+   "n": 1481,
+   "pct": 62.7,
+   "moe": 2.5
+  },
+  "LinkedIn Insight": {
+   "k": 694,
+   "n": 1481,
+   "pct": 46.9,
+   "moe": 2.5
+  },
+  "HubSpot": {
+   "k": 546,
+   "n": 1481,
+   "pct": 36.9,
+   "moe": 2.5
+  },
+  "Marketo": {
+   "k": 58,
+   "n": 1481,
+   "pct": 3.9,
+   "moe": 1.0
+  },
+  "Salesforce/Pardot": {
+   "k": 26,
+   "n": 1481,
+   "pct": 1.8,
+   "moe": 0.7
+  },
+  "Intercom": {
+   "k": 75,
+   "n": 1481,
+   "pct": 5.1,
+   "moe": 1.1
+  },
+  "Segment": {
+   "k": 32,
+   "n": 1481,
+   "pct": 2.2,
+   "moe": 0.7
+  }
+ },
+ "hubspot_vid": {
+  "k": 274,
+  "n": 546,
+  "pct": 50.2,
+  "moe": 4.2
+ },
+ "nonhubspot_vid": {
+  "k": 218,
+  "n": 935,
+  "pct": 23.3,
+  "moe": 2.7
+ },
+ "linkedin_novid": {
+  "k": 313,
+  "n": 694,
+  "pct": 45.1,
+  "moe": 3.7
+ },
+ "nolinkedin_vid": {
+  "k": 111,
+  "n": 787,
+  "pct": 14.1,
+  "moe": 2.4
+ },
+ "map_novid": {
+  "k": 294,
+  "n": 605,
+  "pct": 48.6,
+  "moe": 4.0
+ },
+ "no_tracking": {
+  "k": 280,
+  "n": 1481,
+  "pct": 18.9,
+  "moe": 2.0
+ },
+ "qualified_only": 12,
+ "A_size": {
+  "b": {
+   "k": 94,
+   "n": 375,
+   "pct": 25.1,
+   "moe": 4.4
+  },
+  "c": {
+   "k": 83,
+   "n": 312,
+   "pct": 26.6,
+   "moe": 4.9
+  }
+ },
+ "C_size": {
+  "b": {
+   "k": 59,
+   "n": 206,
+   "pct": 28.6,
+   "moe": 6.2
+  },
+  "c": {
+   "k": 221,
+   "n": 495,
+   "pct": 44.6,
+   "moe": 4.4
+  },
+  "d": {
+   "k": 29,
+   "n": 63,
+   "pct": 46.0,
+   "moe": 12.3
+  }
+ }
+}
