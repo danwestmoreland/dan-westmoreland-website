@@ -22,6 +22,7 @@ Dan Westmoreland has run demand generation for software companies since 2014: Ma
 - Case studies: https://danwestmoreland.com/work/
 - Pricing: https://danwestmoreland.com/pricing/
 - Plays (built systems, with files): https://danwestmoreland.com/plays/
+- The Visitor ID Benchmark (original research, December 2026: 1,481 B2B software homepages scanned for visitor identification tools; 67% had none): https://danwestmoreland.com/research/visitor-id-benchmark/
 - Writing: https://danwestmoreland.com/writing/
 - Newsletter: https://danwestmoreland.com/newsletter/
 - Book a call: https://danwestmoreland.com/book/

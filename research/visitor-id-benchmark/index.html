@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Visitor ID Benchmark: 67% of B2B SaaS Sites Can't Identify Visitors</title>
+  <meta name="description" content="Original research: we scanned 1,600 B2B software company homepages for website visitor identification tools. 67% had none. Adoption by team, size and stack, tool market share, and the free PDF." />
+  <meta property="og:title" content="The Visitor ID Benchmark: 67% of B2B SaaS Sites Can't Identify Visitors" />
+  <meta property="og:description" content="We scanned 1,600 B2B software homepages for visitor identification tools. 67% had none. Free PDF." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://danwestmoreland.com/research/visitor-id-benchmark/" />
+  <meta property="og:image" content="https://danwestmoreland.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://danwestmoreland.com/og-image.png" />
+  <link rel="canonical" href="https://danwestmoreland.com/research/visitor-id-benchmark/" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <style>
+.vb-big { font-family: var(--serif); font-weight: 700; font-size: clamp(96px, 20vw, 190px); line-height: .9; letter-spacing: -0.04em; color: var(--accent); }
+.vb-hl { background: linear-gradient(transparent 60%, rgba(240,138,98,.42) 60%); background-size: 0% 100%; background-repeat: no-repeat; transition: background-size 1.1s cubic-bezier(.2,.7,.2,1) .25s; color: var(--ink); font-weight: 600; }
+.rv.in .vb-hl, .vb-hl.in, html:not(.js) .vb-hl { background-size: 100% 100%; }
+.vb-bars { margin: 8px 0 8px; max-width: 760px; }
+.vb-bar { display: grid; grid-template-columns: minmax(130px, 240px) 1fr 56px; align-items: center; column-gap: 14px; padding: 9px 0; }
+.vb-bar .l { font-size: 15px; font-weight: 500; }
+.vb-bar .t { height: 20px; background: var(--trust-soft); border-radius: 4px; overflow: hidden; }
+.vb-bar .f { height: 100%; background: var(--trust); border-radius: 4px; }
+.vb-bar.tool .f { background: var(--accent); }
+.vb-bar .v { font-family: var(--serif); font-weight: 700; font-size: 18px; text-align: right; }
+.vb-bar .s { grid-column: 1 / -1; font-size: 13px; color: var(--ink-soft); }
+.vb-h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; margin: 36px 0 10px; }
+.vb-p { max-width: 64ch; color: var(--ink-soft); margin-bottom: 16px; }
+.vb-p strong { color: var(--ink); }
+.vb-dl { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; margin-top: 36px; }
+.vb-meta { font-size: 14px; color: var(--ink-soft); }
+.vb-list { max-width: 64ch; color: var(--ink-soft); padding-left: 20px; }
+.vb-list li { margin-bottom: 8px; }
+.vb-faq h3 { font-family: var(--serif); font-weight: 500; font-size: 20px; margin: 26px 0 8px; }
+@media (max-width: 560px) { .vb-bar { grid-template-columns: 1fr 52px; } .vb-bar .l { grid-column: 1 / -1; } }
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://danwestmoreland.com/#dan",
+  "name": "Dan Westmoreland",
+  "url": "https://danwestmoreland.com/",
+  "image": "https://danwestmoreland.com/dan-westmoreland.jpg",
+  "jobTitle": "Fractional marketing leader and GTM engineer",
+  "description": "Fractional marketing leader and GTM engineer for B2B software companies. Ten years running demand generation as a VP and Head of at software companies. Builds inbound engines, outbound systems, and AI SDRs. Based in Atlanta, Georgia.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Atlanta",
+    "addressRegion": "GA",
+    "addressCountry": "US"
+  },
+  "email": "mailto:dan@danwestmoreland.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/danwestmoreland/"
+  ],
+  "knowsAbout": [
+    "GTM engineering",
+    "Demand generation",
+    "Fractional CMO",
+    "AI SDR",
+    "Outbound email systems",
+    "Clay",
+    "HubSpot",
+    "B2B SaaS marketing"
+  ],
+  "alumniOf": [
+    {
+      "@type": "Organization",
+      "name": "Marketo"
+    },
+    {
+      "@type": "Organization",
+      "name": "Deputy"
+    },
+    {
+      "@type": "Organization",
+      "name": "Fountain"
+    },
+    {
+      "@type": "Organization",
+      "name": "Northpass"
+    },
+    {
+      "@type": "Organization",
+      "name": "Movable Ink"
+    },
+    {
+      "@type": "Organization",
+      "name": "Curve Dental"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Report",
+      "@id": "https://danwestmoreland.com/research/visitor-id-benchmark/#report",
+      "headline": "The Visitor ID Benchmark, December 2026",
+      "name": "The Visitor ID Benchmark",
+      "description": "Original research: we scanned 1,600 B2B software company homepages for website visitor identification tools. 67% had none. Adoption by team, size and stack, tool market share, and the free PDF.",
+      "datePublished": "2026-12-02",
+      "author": {
+        "@id": "https://danwestmoreland.com/#dan"
+      },
+      "publisher": {
+        "@id": "https://danwestmoreland.com/#dan"
+      },
+      "url": "https://danwestmoreland.com/research/visitor-id-benchmark/",
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://danwestmoreland.com/research/visitor-id-benchmark/visitor-id-benchmark-2026.pdf",
+        "encodingFormat": "application/pdf"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://danwestmoreland.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The Visitor ID Benchmark",
+          "item": "https://danwestmoreland.com/research/visitor-id-benchmark/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What share of B2B SaaS companies use website visitor identification?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In a December 2026 scan of 1,481 B2B software company homepages, 33% had a detectable visitor identification tool and 67% had none. Among companies with no marketing leader the rate was 26%; in the broader market it was 40%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which website visitor identification tool is most common?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RB2B, found on 13.7% of homepages in the sample. Leadfeeder (Dealfront) was next at 5.7%, then 6sense at 4.5% and ZoomInfo WebSights at 4.2%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How was visitor identification detected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each homepage was fetched once without running JavaScript, along with every Google Tag Manager container it referenced. A tool counted only when its script host or loader code appeared. Tools loaded another way are missed, so real adoption is somewhat higher."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><g id="m" transform="translate(14 81) scale(0.044286 -0.044286) translate(19 0)"><path d="M-19 7Q-19 11 -16.5 13.0Q-14 15 -7 16L79 26Q98 28 108.5 34.0Q119 40 126.0 51.0Q133 62 137 79Q154 137 176.5 220.0Q199 303 226.5 402.0Q254 501 283.0 607.0Q312 713 340.5 818.5Q369 924 395.5 1020.0Q422 1116 443.0 1194.0Q464 1272 477 1324Q484 1348 477.0 1358.5Q470 1369 445 1372L356 1384Q346 1386 342.5 1388.0Q339 1390 339 1394Q339 1397 342.0 1398.5Q345 1400 351 1400H879Q1005 1400 1107.0 1358.0Q1209 1316 1276.5 1231.5Q1344 1147 1367.5 1021.0Q1391 895 1361 726Q1332 566 1259.0 433.5Q1186 301 1074.5 204.0Q963 107 818.5 53.5Q674 0 501 0H-8Q-14 0 -16.5 2.0Q-19 4 -19 7ZM510 18Q607 18 699.5 62.0Q792 106 872.5 195.5Q953 285 1014.5 421.0Q1076 557 1113 739Q1146 908 1141.0 1030.0Q1136 1152 1101.0 1230.5Q1066 1309 1007.5 1346.5Q949 1384 873 1384H791Q763 1384 740.5 1364.5Q718 1345 706 1300Q690 1243 668.5 1165.0Q647 1087 622.0 995.5Q597 904 571.0 807.0Q545 710 518.5 612.5Q492 515 468.0 426.0Q444 337 424.0 261.5Q404 186 390 133Q374 76 388.0 47.0Q402 18 446 18Z" fill="currentColor"/></g><circle cx="83" cy="75" r="7.5" fill="var(--accent)"/></svg><span>Dan Westmoreland</span></a>
+    <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" onclick="var h=this.closest('.site-header');h.classList.toggle('menu-open');this.setAttribute('aria-expanded',h.classList.contains('menu-open'))"><svg class="ic-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="ic-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <nav>
+      <div class="nav-dd nav-mega"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false" onclick="var p=this.parentNode;p.classList.toggle('open');this.setAttribute('aria-expanded',p.classList.contains('open'))">Who I help <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3.5 5 7.5 9 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dd-menu mega"><a href="/for/founders/"><b>Founders and CEOs</b><span>You're running marketing yourself and the pipeline number doesn't wait. I take the seat until your hire starts.</span><em>Operator retainer →</em></a><a href="/for/sales-leaders/"><b>Sales leaders</b><span>Eight years carrying a bag, then I built the inbound engine. Signals your reps can call today.</span><em>AI SDR Install →</em></a><a href="/for/growth-marketers/"><b>Demand gen and growth</b><span>I've had your job at five companies. Clay, HubSpot, and AI workflows built with you, not for you.</span><em>Builds and audits →</em></a><a href="/for/revops/"><b>RevOps</b><span>Outbound infrastructure, CRM sync, and intent routing that your sales team actually uses.</span><em>Outbound Engine →</em></a></div></div>
+      <a href="/services/">Services</a>
+      <a href="/work/">Work</a>
+      <a href="/pricing/">Pricing</a>
+      <div class="nav-dd"><button type="button" class="nav-dd-btn" aria-haspopup="true" aria-expanded="false" onclick="var p=this.parentNode;p.classList.toggle('open');this.setAttribute('aria-expanded',p.classList.contains('open'))">Resources <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3.5 5 7.5 9 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="nav-dd-menu"><a href="/plays/">Plays <span>One built system a week</span></a><a href="/writing/">Writing <span>Essays on GTM and AI</span></a><a href="/newsletter/">Newsletter <span>Get the weekly play by email</span></a><a href="/speaking/">Speaking <span>Keynotes, podcasts, team sessions</span></a></div></div>
+      <a href="/book/" class="nav-cta">Book a call</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero" style="padding-bottom:48px">
+      <p class="eyebrow">Original research · December 2026</p>
+      <h1>The Visitor ID Benchmark: who can see who is on their <em>website?</em></h1>
+      <p class="lede">I read the homepages of 1,600 B2B software companies to find out which ones can identify their visitors, and what they use to do it. <strong>Two in three cannot.</strong></p>
+      <div class="vb-dl">
+        <a class="btn" href="/research/visitor-id-benchmark/visitor-id-benchmark-2026.pdf" download>Download the report (PDF) →</a>
+        <span class="vb-meta">7 pages · free · no form</span>
+      </div>
+    </section>
+
+    <section>
+      <p class="eyebrow">The headline</p>
+      <div class="vb-big">67%</div>
+      <h2 class="section-title" style="margin-top:18px;max-width:22ch">of B2B software companies have <span class="vb-hl">no way to see who visits their site.</span></h2>
+      <p class="vb-p">On December 2, 2026 I loaded 1,481 company homepages, and every Google Tag Manager container they reference, and looked for the scripts of 21 visitor identification tools. 989 had none. The margin of error is about 2 points either way.</p>
+      <div class="stat-row" style="margin-top:36px">
+        <div class="stat"><span class="stat-num">45%</span><span class="stat-label">of companies running the LinkedIn ad pixel cannot identify the visitors it brings</span></div>
+        <div class="stat"><span class="stat-num">26% vs 40%</span><span class="stat-label">adoption without a marketing leader, against the broader market</span></div>
+        <div class="stat"><span class="stat-num">14%</span><span class="stat-label">run RB2B, more than twice the share of the next tool</span></div>
+      </div>
+    </section>
+
+    <section>
+      <p class="eyebrow">Who has it</p>
+      <h2 class="section-title">Adoption follows <em>the marketing hire,</em> not the headcount.</h2>
+      <p class="vb-p">Half the sample was drawn from companies with no marketing leader at director level or above. Half came from the broader market of B2B subscription software companies.</p>
+      <h3 class="vb-h3">Share with a visitor identification tool, by team</h3>
+      <div class="vb-bars"><div class="vb-bar "><div class="l">No marketing leader on staff</div><div class="t"><div class="f" style="width:25.5%"></div></div><div class="v">26%</div><div class="s">n = 717</div></div><div class="vb-bar "><div class="l">Broader B2B software market</div><div class="t"><div class="f" style="width:40.4%"></div></div><div class="v">40%</div><div class="s">n = 764</div></div></div>
+      <h3 class="vb-h3">By company size</h3>
+      <div class="vb-bars"><div class="vb-bar "><div class="l">11 to 50 employees</div><div class="t"><div class="f" style="width:26.3%"></div></div><div class="v">26%</div><div class="s">n = 581</div></div><div class="vb-bar "><div class="l">51 to 200 employees</div><div class="t"><div class="f" style="width:37.7%"></div></div><div class="v">38%</div><div class="s">n = 807</div></div><div class="vb-bar "><div class="l">201 to 500 employees</div><div class="t"><div class="f" style="width:43.1%"></div></div><div class="v">43%</div><div class="s">n = 72, wide margin</div></div></div>
+      <p class="vb-p" style="margin-top:20px">Size matters less than it looks. Among companies with no marketing leader the rate is flat: <strong>25% at 11 to 50 employees and 27% at 51 to 200.</strong> In the broader market it climbs from 29% to 45% across the same bands. <span class="vb-hl">Somebody has to own the tag.</span> Where nobody does, growing the company does not install it.</p>
+    </section>
+
+    <section>
+      <p class="eyebrow">What they run</p>
+      <h2 class="section-title">One tool is on <em>14% of sites.</em> The rest split the remainder.</h2>
+      <p class="vb-p">Share of all 1,481 reachable homepages running each tool. A site can run more than one.</p>
+      <div class="vb-bars"><div class="vb-bar tool"><div class="l">RB2B</div><div class="t"><div class="f" style="width:100.0%"></div></div><div class="v">13.7%</div></div><div class="vb-bar tool"><div class="l">Leadfeeder (Dealfront)</div><div class="t"><div class="f" style="width:41.9%"></div></div><div class="v">5.7%</div></div><div class="vb-bar tool"><div class="l">6sense</div><div class="t"><div class="f" style="width:32.5%"></div></div><div class="v">4.5%</div></div><div class="vb-bar tool"><div class="l">ZoomInfo WebSights</div><div class="t"><div class="f" style="width:30.5%"></div></div><div class="v">4.2%</div></div><div class="vb-bar tool"><div class="l">Apollo visitor tracking</div><div class="t"><div class="f" style="width:24.1%"></div></div><div class="v">3.3%</div></div><div class="vb-bar tool"><div class="l">Vector</div><div class="t"><div class="f" style="width:22.2%"></div></div><div class="v">3.0%</div></div><div class="vb-bar tool"><div class="l">Clearbit</div><div class="t"><div class="f" style="width:18.7%"></div></div><div class="v">2.6%</div></div><div class="vb-bar tool"><div class="l">Factors.ai</div><div class="t"><div class="f" style="width:18.2%"></div></div><div class="v">2.5%</div></div><div class="vb-bar tool"><div class="l">Warmly</div><div class="t"><div class="f" style="width:15.8%"></div></div><div class="v">2.2%</div></div><div class="vb-bar tool"><div class="l">Unify</div><div class="t"><div class="f" style="width:14.3%"></div></div><div class="v">2.0%</div></div><div class="vb-bar tool"><div class="l">Instantly visitors</div><div class="t"><div class="f" style="width:12.3%"></div></div><div class="v">1.7%</div></div><div class="vb-bar tool"><div class="l">Common Room</div><div class="t"><div class="f" style="width:11.8%"></div></div><div class="v">1.6%</div></div></div>
+      <p class="vb-p" style="margin-top:20px"><strong>18%</strong> run at least one tool sold on identifying individual visitors (RB2B, Vector, Warmly or Instantly). Another 15% run company-level tools only. Of the companies with any tool, <span class="vb-hl">38% run two or more.</span></p>
+    </section>
+
+    <section>
+      <p class="eyebrow">The gaps</p>
+      <h2 class="section-title">Paying for the click, <em>blind to the visit.</em></h2>
+      <p class="vb-p">47% of the sample runs the LinkedIn ad pixel, the clearest sign of a paid B2B program. Of those 694 companies, <span class="vb-hl">313 (45%) cannot identify the visitors those ads bring in.</span></p>
+      <h3 class="vb-h3">Share with a visitor identification tool, by the rest of the stack</h3>
+      <div class="vb-bars"><div class="vb-bar "><div class="l">Run HubSpot</div><div class="t"><div class="f" style="width:50.2%"></div></div><div class="v">50%</div><div class="s">n = 546</div></div><div class="vb-bar "><div class="l">No HubSpot detected</div><div class="t"><div class="f" style="width:23.3%"></div></div><div class="v">23%</div><div class="s">n = 935</div></div><div class="vb-bar "><div class="l">No LinkedIn ad pixel</div><div class="t"><div class="f" style="width:14.1%"></div></div><div class="v">14%</div><div class="s">n = 787</div></div></div>
+      <p class="vb-p" style="margin-top:20px">HubSpot shops are the most likely to have it, and still only half do. Across every company running a marketing automation platform (HubSpot, Marketo or Pardot), <strong>49% have forms and nurture in place and no view of the visitors who never fill one out.</strong> And 19% of homepages carry no analytics, marketing or identification script of any kind.</p>
+    </section>
+
+    <section>
+      <p class="eyebrow">What to do about it</p>
+      <h2 class="section-title">The fix is <em>an afternoon of routing,</em> not a new platform.</h2>
+      <p class="vb-p">Installing a script is the easy part. The companies that get pipeline from visitor identification decide what happens after a name appears: which pages count as intent, which companies are a fit, who gets the alert, and how often. The full build, with the routing rules and a working mock, is <a href="/plays/visitor-id-to-slack/">Play No. 1: Visitor ID to Slack</a>.</p>
+      <div class="vb-dl" style="margin-top:20px">
+        <a class="btn" href="/research/visitor-id-benchmark/visitor-id-benchmark-2026.pdf" download>Download the report (PDF) →</a>
+        <a class="btn-ghost" href="/plays/visitor-id-to-slack/">Read the play</a>
+      </div>
+    </section>
+
+    <section>
+      <p class="eyebrow">Method and limits</p>
+      <h2 class="section-title">How this was measured, and <em>what it misses.</em></h2>
+      <p class="vb-p"><strong>The population.</strong> 4,997 privately held B2B software companies headquartered in the US or Canada with 11 to 500 employees and roughly $1M to $75M in revenue, built from LinkedIn company data in Clay. Agencies, consultancies and staffing firms were excluded.</p>
+      <p class="vb-p"><strong>The sample.</strong> 1,600 companies drawn at random: 800 from the 2,548 with no marketing leader at director level or above and four or fewer marketers, and 800 from the remaining 2,449. 119 homepages blocked the request or did not load and were dropped, leaving 1,481.</p>
+      <p class="vb-p"><strong>The scan.</strong> Each homepage was fetched once on December 2, 2026, with no JavaScript executed. Any Google Tag Manager container referenced in the page was fetched too, which matters: <span class="vb-hl">50% of the companies with a tool load it only through the tag manager.</span> A tool counted only when its script host or loader code appeared.</p>
+      <p class="vb-p"><strong>Tools checked.</strong> RB2B, Leadfeeder (Dealfront), 6sense, ZoomInfo WebSights, Apollo visitor tracking, Vector, Clearbit, Factors.ai, Warmly, Unify, Instantly visitors, Common Room, Snitcher, Demandbase, Reo.dev, Koala, Albacross, Lead Forensics, Visitor Queue, Leadinfo, Happierleads.</p>
+      <p class="vb-p"><strong>What this misses.</strong></p>
+      <ul class="vb-list">
+        <li>Tools loaded by JavaScript bundles, Segment, or a consent banner that waits for a click. The true adoption rate is somewhat higher than reported.</li>
+        <li>Tools installed only on inner pages such as pricing.</li>
+        <li>Server-side identification, including HubSpot's built-in company enrichment, which leaves no script to find.</li>
+        <li>Whether anyone looks at the data. A script on the page is not a process.</li>
+      </ul>
+      <p class="vb-p" style="margin-top:16px">Margins of error at 95% confidence are about 2 points for the whole sample and 3 to 5 points for the larger segments. The 201 to 500 band has only 72 companies and should be read as directional.</p>
+      <div class="vb-faq">
+        <h3>What share of B2B SaaS companies use website visitor identification?</h3><p class="vb-p">In a December 2026 scan of 1,481 B2B software company homepages, 33% had a detectable visitor identification tool and 67% had none. Among companies with no marketing leader the rate was 26%; in the broader market it was 40%.</p><h3>Which website visitor identification tool is most common?</h3><p class="vb-p">RB2B, found on 13.7% of homepages in the sample. Leadfeeder (Dealfront) was next at 5.7%, then 6sense at 4.5% and ZoomInfo WebSights at 4.2%.</p><h3>How was visitor identification detected?</h3><p class="vb-p">Each homepage was fetched once without running JavaScript, along with every Google Tag Manager container it referenced. A tool counted only when its script host or loader code appeared. Tools loaded another way are missed, so real adoption is somewhat higher.</p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="band-inner">
+        <h2>Want to know <em>where your company landed?</em></h2>
+        <p style="max-width:56ch;margin-top:20px;color:var(--on-trust-muted)">If your domain was in the sample I can tell you what the scan found on your site and what I would do first.</p>
+        <a class="btn" href="/book/">Book a call →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Dan Westmoreland</p>
+    <p>
+      <a href="/services/">Services</a> ·
+      <a href="/work/">Work</a> ·
+      <a href="/pricing/">Pricing</a> ·
+      <a href="/writing/">Writing</a> ·
+      <a href="/plays/">Plays</a> ·
+      <a href="/newsletter/">Newsletter</a> ·
+      <a href="https://www.linkedin.com/in/danwestmoreland/">LinkedIn</a> ·
+      <a href="mailto:dan@danwestmoreland.com">Email</a> ·
+      <a href="/privacy/">Privacy</a>
+    </p>
+  </footer>
+
+  <script src="/assets/site.js" defer></script>
+<script>(function(){var h=document.querySelector('.site-header');if(!h)return;var t=false;function u(){var s=window.scrollY>24;if(s!==t){t=s;h.classList.toggle('is-stuck',s);}}window.addEventListener('scroll',u,{passive:true});u();})();</script>
+</body>
+</html>
