@@ -87,8 +87,8 @@ body { font-family: 'Inter', system-ui, sans-serif; color: #15171A; font-size: 1
 .pg:last-child { page-break-after: auto; }
 .cover { background: #1F3D36; color: #F6F5F1; padding: 1in 0.9in; }
 .cover .mark { width: 0.7in; height: 0.7in; }
-.cover .kicker { font-size: 9.5pt; letter-spacing: 0.16em; text-transform: uppercase; color: #BFD0C9; font-weight: 600; margin-top: 2.1in; }
-.cover h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 50pt; line-height: 1.04; letter-spacing: -0.025em; margin-top: 0.25in; max-width: 6.2in; }
+.cover .kicker { font-size: 9.5pt; letter-spacing: 0.16em; text-transform: uppercase; color: #BFD0C9; font-weight: 600; margin-top: 1.7in; }
+.cover h1 { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 43pt; line-height: 1.07; letter-spacing: -0.025em; margin-top: 0.25in; max-width: 6.5in; }
 .cover h1 em { color: #F08A62; font-style: italic; }
 .cover .sub { font-size: 14pt; line-height: 1.5; color: #BFD0C9; margin-top: 0.4in; max-width: 5.4in; }
 .cover .foot { position: absolute; left: 0.9in; right: 0.9in; bottom: 0.9in; display: flex; justify-content: space-between; font-size: 10pt; color: #BFD0C9; border-top: 1px solid rgba(246,245,241,.25); padding-top: 0.18in; }
@@ -155,8 +155,8 @@ PRINT = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <section class="pg cover">
   <div class="mark">{MARK_L}</div>
   <div class="kicker">Original research · {DATE}</div>
-  <h1>Who can see who is on their <em>website?</em></h1>
-  <p class="sub">The Visitor ID Benchmark. We read the homepages of {S['scanned']:,} B2B software companies to find out which ones can identify their visitors, and what they use to do it.</p>
+  <h1>What if you could call your buyers <em>the day they visit your pricing page?</em></h1>
+  <p class="sub">The Visitor ID Benchmark. {p(none)} of B2B software companies cannot see who is on their website. We read {S['scanned']:,} homepages to find out who can, and what they use to do it.</p>
   <div class="foot"><span>Dan Westmoreland</span><span>danwestmoreland.com</span></div>
 </section>
 
@@ -339,9 +339,9 @@ PAGE = f"""<!doctype html>
 
   <main>
     <section class="page-hero" style="padding-bottom:48px">
-      <p class="eyebrow">Original research · {DATE}</p>
-      <h1>The Visitor ID Benchmark: who can see who is on their <em>website?</em></h1>
-      <p class="lede">I read the homepages of {S['scanned']:,} B2B software companies to find out which ones can identify their visitors, and what they use to do it. <strong>Two in three cannot.</strong></p>
+      <p class="eyebrow">The Visitor ID Benchmark · {DATE}</p>
+      <h1>What if you could call your buyers <em>the day they visit your pricing page?</em></h1>
+      <p class="lede"><strong>{p(none)} of B2B software companies cannot. They have no way to see who is on their site.</strong> I read {S['scanned']:,} homepages to find out who can, and what they use to do it.</p>
       <div class="vb-dl">
         <a class="btn" href="{DL}" download>Download the report (PDF) →</a>
         <span class="vb-meta">7 pages · free · no form</span>
